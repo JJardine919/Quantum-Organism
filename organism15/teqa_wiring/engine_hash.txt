@@ -1,0 +1,4 @@
+Big J J3(O) engine source intentionally NOT included (hash proves version without exposing IP).
+7fdab2ca12c66d8b6cdfb81c15753e8ba324499aa2a459ce84083a68df763d7d  engine_dbx.py
+d664873c98b75123a6b146a0d1ee3a42644d14e8b5a4744a38a8da43610f33a2  stage4_dbx.py
+6ea1f6a360432243a4a6d4f4791ef629be21e338e5b3563be38c39e7965d7643  constants.json

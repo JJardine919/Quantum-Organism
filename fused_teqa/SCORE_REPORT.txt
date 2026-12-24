@@ -1,0 +1,53 @@
+INFORMATION CHECK v2 (practice B): master circuit 0.900, bar 0.890, scramble 0.917 -> PASS
+
+Five signal kinds, right of 150 on each split (chance 30)
+                                      seed 21  seed 22  seed 23  seed 24  seed 25    mean   verdict
+bar                                       113      124      128      122      124   122.2   THE BAR
+bar + ramp (1 number)                     119      129      128      127      128   126.2   NOT CONFIRMED (fresh 1,000: 873 -> 900, +27)
+bar + octonion numbers (scaled)           121      130      133      130      132   129.2   REAL (fresh 1,000: 873 -> 926, +53)
+bar + ramp + octonion numbers             128      134      136      133      133   132.8   REAL (fresh 1,000: 873 -> 939, +66)
+scramble, no circuit                      120      129      131      129      133   128.4   MATCHES (+4.1 points)
+master circuit, no entanglement           115      126      132      125      128   125.2   MATCHES (+2.0 points)
+master circuit (spec wiring)              118      125      131      126      129   125.8   MATCHES (+2.4 points)
+master + neural_mosaic                    118      125      131      126      128   125.6   MATCHES (+2.3 points)
+master + genomic_shock                    125      124      132      132      128   128.2   MATCHES (+4.0 points)
+master + steroid_bridge                   115      126      131      126      128   125.2   MATCHES (+2.0 points)
+master + octonion_shadow                  129      128      136      131      131   131.0   beats the bar but not both controls (+5.9 points)
+master + j3o_collapse                     123      115      120      121      123   120.4   MATCHES (gain changes sign: luck) (-1.2 points)
+master + genomic_mosaic                   116      124      131      126      122   123.8   MATCHES (gain changes sign: luck) (+1.1 points)
+master + carbon_fold                      117      124      132      125      130   125.6   MATCHES (+2.3 points)
+master + synaptic_fusion                  133      138      136      135      136   135.6   beats the bar but not both controls (+8.9 points)
+everything on                             132      129      129      123      129   128.4   MATCHES (+4.1 points)
+
+Each socket's own effect = (master + socket) minus master, windows per split
+master + neural_mosaic                     +0       +0       +0       +0       -1   -0.1p   not kept
+master + genomic_shock                     +7       -1       +1       +6       -1   +1.6p   luck (changes sign)
+master + steroid_bridge                    -3       +1       +0       +0       -1   -0.4p   luck (changes sign)
+master + octonion_shadow                  +11       +3       +5       +5       +2   +3.5p   KEPT
+master + j3o_collapse                      +5      -10      -11       -5       -6   -3.6p   luck (changes sign)
+master + genomic_mosaic                    -2       -1       +0       +0       -7   -1.3p   not kept
+master + carbon_fold                       -1       -1       +1       -1       +1   -0.1p   luck (changes sign)
+master + synaptic_fusion                  +15      +13       +5       +9       +7   +6.5p   KEPT
+
+Neural consensus (70% rule), everything on: answered / abstained per split: 150/0, 150/0, 150/0, 150/0, 150/0
+
+Microsoft service, block 2, right of 30 (chance 15; secondary)
+  bar                                   16
+  bar + ramp (1 number)                 16
+  bar + octonion numbers (scaled)       18
+  bar + ramp + octonion numbers         18
+  scramble, no circuit                  13
+  master circuit, no entanglement       18
+  master circuit (spec wiring)          17
+  master + neural_mosaic                17
+  master + genomic_shock                18
+  master + steroid_bridge               18
+  master + octonion_shadow              16
+  master + j3o_collapse                 14
+  master + genomic_mosaic               17
+  master + carbon_fold                  16
+  master + synaptic_fusion              19
+  everything on                         14
+
+KEPT sockets: master + octonion_shadow, master + synaptic_fusion
+[141.7 s]

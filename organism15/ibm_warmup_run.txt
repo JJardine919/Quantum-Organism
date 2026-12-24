@@ -1,0 +1,10 @@
+--- simulator (1s)
+  round 1 dawn 0.33: exciton 0.064, ramp 1.149, bridges 13/13 3/4, Voodoo INVESTIGATE steer -0.95 throttle -0.81 brake +0.91
+  round 2 dawn 0.67: exciton 0.186, ramp 1.148, bridges 13/13 4/4, Voodoo INVESTIGATE steer -0.95 throttle -0.74 brake +0.89
+  round 3 dawn 1.00: exciton 0.381, ramp 1.145, bridges 12/13 4/4, Voodoo INVESTIGATE steer -0.94 throttle -0.66 brake +0.88
+--- chip ibm_kingston (344s)
+  round 1 dawn 0.33: exciton 0.176, ramp 1.136, bridges 13/13 3/4, Voodoo INVESTIGATE steer -0.95 throttle -0.81 brake +0.91
+  round 2 dawn 0.67: exciton 0.257, ramp 1.139, bridges 12/13 4/4, Voodoo INVESTIGATE steer -0.96 throttle -0.80 brake +0.89
+  round 3 dawn 1.00: exciton 0.400, ramp 1.143, bridges 12/13 4/4, Voodoo INVESTIGATE steer -0.96 throttle -0.75 brake +0.87
+chip vs simulator after warm-up: genome |dZ| 0.035, exciton 0.054, energy flow 0.021; chip block-encoding TVD 0.082, inverse-sqrt error 0.025
+saved ibm_warmup_ibm_kingston_20261219-043736.json

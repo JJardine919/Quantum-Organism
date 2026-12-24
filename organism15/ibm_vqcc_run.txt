@@ -1,0 +1,10 @@
+job dcj49thkg2os73ekgkfg on ibm_kingston, 8 circuits x 8192 shots
+DQI v=00000: satisfied 0.763 (exact 0.844, random 0.500) | TVD 0.129 | kept 0.42 | 2q 140
+DQI v=10110: satisfied 0.670 (exact 0.724, random 0.500) | TVD 0.109 | kept 0.44 | 2q 132
+DQI v=01101: satisfied 0.551 (exact 0.604, random 0.500) | TVD 0.116 | kept 0.45 | 2q 126
+DQI v=11111: satisfied 0.564 (exact 0.604, random 0.500) | TVD 0.091 | kept 0.45 | 2q 134
+invsqrt m=1.0: estimate 0.9438 vs 1/sqrt 1.0000 (perfect machine 1.0000) | table hit 0.419 (random 0.031) | 2q 145
+invsqrt m=1.3: estimate 0.8584 vs 1/sqrt 0.8771 (perfect machine 0.8790) | table hit 0.370 (random 0.031) | 2q 149
+invsqrt m=1.62: estimate 0.8120 vs 1/sqrt 0.7857 (perfect machine 0.7869) | table hit 0.407 (random 0.031) | 2q 141
+invsqrt m=1.95: estimate 0.7662 vs 1/sqrt 0.7161 (perfect machine 0.7165) | table hit 0.399 (random 0.031) | 2q 145
+saved ibm_vqcc_ibm_kingston_20261219-024923.json

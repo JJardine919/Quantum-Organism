@@ -1,0 +1,262 @@
+{
+ "faults|4|birth": {
+  "wide": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": -0.0023685563369969962
+  },
+  "local": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": -0.0019044209495056742
+  },
+  "mode": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": 0.0010406755124525802
+  }
+ },
+ "faults|5|birth": {
+  "wide": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": -0.03194155502310886
+  },
+  "local": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": -0.014225825030369186
+  },
+  "mode": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": -0.014168340823128763
+  }
+ },
+ "faults|1|birth": {
+  "wide": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": -0.000554818423505643
+  },
+  "local": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": -0.0007164386831616332
+  },
+  "mode": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": -0.0005867798765004029
+  }
+ },
+ "faults|3|birth": {
+  "wide": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": -0.0011872398401443008
+  },
+  "local": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": -0.0004943243189183067
+  },
+  "mode": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": -0.0013922519558965973
+  }
+ },
+ "faults|0|birth": {
+  "wide": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": 0.0012373766989928914
+  },
+  "local": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": 0.00038314716614464396
+  },
+  "mode": {
+   "recovery ticks": 15,
+   "gate-failure ticks": 0,
+   "flourishing loss": 0.00021758256514246897
+  }
+ },
+ "faults|2|birth": {
+  "wide": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": -0.00025330512063162394
+  },
+  "local": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": 0.0003198329940122013
+  },
+  "mode": {
+   "recovery ticks": 12,
+   "gate-failure ticks": 0,
+   "flourishing loss": -0.0003407585227463095
+  }
+ },
+ "edge|0|birth": {
+  "at goal": 0.7,
+  "CO2 rise ppm/yr": 1.2910321936035567,
+  "recognition": 0.8274740429835636,
+  "flourishing": 0.8880955963968323,
+  "trust": 0.558145,
+  "found person's goal": 1.0,
+  "first fixed-point tick": 14
+ },
+ "edge|1|birth": {
+  "at goal": 0.8833333333333333,
+  "CO2 rise ppm/yr": 1.212410935863462,
+  "recognition": 0.813602899714069,
+  "flourishing": 0.8214144739160737,
+  "trust": 0.49500000000000005,
+  "found person's goal": 1.0,
+  "first fixed-point tick": 21
+ },
+ "edge|3|birth": {
+  "at goal": 0.9333333333333333,
+  "CO2 rise ppm/yr": 1.2590116622973082,
+  "recognition": 0.8329583402083721,
+  "flourishing": 0.8116114982305014,
+  "trust": 0.45,
+  "found person's goal": 0.0,
+  "first fixed-point tick": 20
+ },
+ "edge|2|birth": {
+  "at goal": 0.95,
+  "CO2 rise ppm/yr": 1.2601170358051645,
+  "recognition": 0.8301848617960799,
+  "flourishing": 0.8304428433405143,
+  "trust": 0.5545,
+  "found person's goal": 1.0,
+  "first fixed-point tick": 10
+ },
+ "faults|6|birth": {
+  "wide": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": -0.0007856425266951473
+  },
+  "local": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": 0.0005016073334637028
+  },
+  "mode": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": -0.00013288945034612977
+  }
+ },
+ "faults|7|birth": {
+  "wide": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": 0.10853928650651817
+  },
+  "local": {
+   "recovery ticks": 19,
+   "gate-failure ticks": 0,
+   "flourishing loss": -0.001936433616219082
+  },
+  "mode": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": -0.0016561766556195412
+  }
+ },
+ "faults|8|birth": {
+  "wide": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": -0.02170868948731268
+  },
+  "local": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": 0.02111780369435442
+  },
+  "mode": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": -0.008348493113031697
+  }
+ },
+ "faults|9|birth": {
+  "wide": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": -2.647825837327922e-05
+  },
+  "local": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": 0.0010937297994950469
+  },
+  "mode": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": -4.234140479262294e-05
+  }
+ },
+ "edge|4|birth": {
+  "at goal": 0.8666666666666667,
+  "CO2 rise ppm/yr": 1.2350953705480785,
+  "recognition": 0.8047059969827509,
+  "flourishing": 0.8975721956151262,
+  "trust": 0.631855,
+  "found person's goal": 1.0,
+  "first fixed-point tick": 25
+ },
+ "edge|5|birth": {
+  "at goal": 0.4166666666666667,
+  "CO2 rise ppm/yr": 1.2743685228364614,
+  "recognition": 0.8263531125994392,
+  "flourishing": 0.8943054420371771,
+  "trust": 0.6045985530550001,
+  "found person's goal": 1.0,
+  "first fixed-point tick": 10
+ },
+ "edge|6|birth": {
+  "at goal": 0.95,
+  "CO2 rise ppm/yr": 1.2336584418593342,
+  "recognition": 0.8443996701797326,
+  "flourishing": 0.8355851958101209,
+  "trust": 0.5909500000000001,
+  "found person's goal": 1.0,
+  "first fixed-point tick": 14
+ },
+ "edge|7|birth": {
+  "at goal": 0.6333333333333333,
+  "CO2 rise ppm/yr": 1.3346424335375924,
+  "recognition": 0.8644882810343789,
+  "flourishing": 0.8996383484147829,
+  "trust": 0.6462669655000001,
+  "found person's goal": 1.0,
+  "first fixed-point tick": 21
+ },
+ "edge|8|birth": {
+  "at goal": 0.7666666666666667,
+  "CO2 rise ppm/yr": 1.254206544776479,
+  "recognition": 0.7697773920964753,
+  "flourishing": 0.8986576716445301,
+  "trust": 0.631622295,
+  "found person's goal": 1.0,
+  "first fixed-point tick": 26
+ },
+ "edge|9|birth": {
+  "at goal": 0.9166666666666666,
+  "CO2 rise ppm/yr": 1.210526597555524,
+  "recognition": 0.7893621769354859,
+  "flourishing": 0.8861876641886849,
+  "trust": 0.558145,
+  "found person's goal": 1.0,
+  "first fixed-point tick": 29
+ }
+}

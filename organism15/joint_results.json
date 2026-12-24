@@ -1,0 +1,782 @@
+{
+ "faults|0|joint": {
+  "wide": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": 0.0011685164923944003
+  },
+  "local": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": 0.00046538107211575587
+  },
+  "mode": {
+   "recovery ticks": 14,
+   "gate-failure ticks": 0,
+   "flourishing loss": 0.00015958204678895527
+  }
+ },
+ "faults|2|joint": {
+  "wide": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": -0.1612972995748166
+  },
+  "local": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": -0.09711762300294215
+  },
+  "mode": {
+   "recovery ticks": 13,
+   "gate-failure ticks": 0,
+   "flourishing loss": -0.09807829874142165
+  }
+ },
+ "faults|5|joint": {
+  "wide": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": -0.01602981992809928
+  },
+  "local": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": -0.09231172613700372
+  },
+  "mode": {
+   "recovery ticks": 17,
+   "gate-failure ticks": 0,
+   "flourishing loss": -0.07552434038890583
+  }
+ },
+ "faults|4|joint": {
+  "wide": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": -0.0020727779824727
+  },
+  "local": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": -0.0022353402232098227
+  },
+  "mode": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": 0.0011162472224291297
+  }
+ },
+ "faults|3|joint": {
+  "wide": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": -0.001197279309288959
+  },
+  "local": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": -0.0004426685852149603
+  },
+  "mode": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": -0.0012360718310320483
+  }
+ },
+ "faults|1|joint": {
+  "wide": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": 0.0060061877356103995
+  },
+  "local": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": -0.0009013878207891146
+  },
+  "mode": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": -0.00058929955516275
+  }
+ },
+ "edge|0|joint": {
+  "at goal": 0.7,
+  "CO2 rise ppm/yr": 1.2901599834224824,
+  "recognition": 0.8276248739440819,
+  "flourishing": 0.8950843977037084,
+  "trust": 0.59905,
+  "found person's goal": 1.0,
+  "first fixed-point tick": 12
+ },
+ "edge|1|joint": {
+  "at goal": 0.85,
+  "CO2 rise ppm/yr": 1.2098904782865794,
+  "recognition": 0.8135281208106226,
+  "flourishing": 0.8931368175318606,
+  "trust": 0.5909500000000001,
+  "found person's goal": 1.0,
+  "first fixed-point tick": 15
+ },
+ "edge|2|joint": {
+  "at goal": 0.6833333333333333,
+  "CO2 rise ppm/yr": 1.2875514386048843,
+  "recognition": 0.8273376058665396,
+  "flourishing": 0.828181233184735,
+  "trust": 0.5448074500000001,
+  "found person's goal": 1.0,
+  "first fixed-point tick": 10
+ },
+ "edge|3|joint": {
+  "at goal": 0.9333333333333333,
+  "CO2 rise ppm/yr": 1.2613941676533034,
+  "recognition": 0.8341779078729232,
+  "flourishing": 0.811825848114118,
+  "trust": 0.45,
+  "found person's goal": 0.0,
+  "first fixed-point tick": 17
+ },
+ "faults|7|joint": {
+  "wide": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": 0.021377201608572413
+  },
+  "local": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": -0.06778294527869083
+  },
+  "mode": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": 0.014706160435688008
+  }
+ },
+ "faults|8|joint": {
+  "wide": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": 0.033469451906336725
+  },
+  "local": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": 0.08178992555498532
+  },
+  "mode": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": 0.04683321593288223
+  }
+ },
+ "edge|4|joint": {
+  "at goal": 0.8666666666666667,
+  "CO2 rise ppm/yr": 1.2316442021671856,
+  "recognition": 0.8018063012655147,
+  "flourishing": 0.8981893452812536,
+  "trust": 0.631855,
+  "found person's goal": 1.0,
+  "first fixed-point tick": 27
+ },
+ "edge|5|joint": {
+  "at goal": 0.48333333333333334,
+  "CO2 rise ppm/yr": 1.2642004772700721,
+  "recognition": 0.8262625660144769,
+  "flourishing": 0.892234382964273,
+  "trust": 0.59143482797455,
+  "found person's goal": 1.0,
+  "first fixed-point tick": 12
+ },
+ "faults|6|joint": {
+  "wide": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": 0.02006861046986873
+  },
+  "local": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": 0.00014457407601755622
+  },
+  "mode": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": -0.00015451490151159762
+  }
+ },
+ "faults|9|joint": {
+  "wide": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": -0.0003987866750250291
+  },
+  "local": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": 0.0010811697264984143
+  },
+  "mode": {
+   "recovery ticks": 18,
+   "gate-failure ticks": 0,
+   "flourishing loss": -0.00017229046429588114
+  }
+ },
+ "faults|0|lagged": {
+  "wide": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": 0.0011063388083716675
+  },
+  "local": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": 0.00022166219798697373
+  },
+  "mode": {
+   "recovery ticks": 15,
+   "gate-failure ticks": 0,
+   "flourishing loss": 7.663881189396538e-05
+  }
+ },
+ "edge|6|joint": {
+  "at goal": 0.95,
+  "CO2 rise ppm/yr": 1.2277961000703257,
+  "recognition": 0.852737351138115,
+  "flourishing": 0.8356958663596433,
+  "trust": 0.5909500000000001,
+  "found person's goal": 1.0,
+  "first fixed-point tick": 28
+ },
+ "edge|7|joint": {
+  "at goal": 0.5,
+  "CO2 rise ppm/yr": 1.3466767883206994,
+  "recognition": 0.8641491267456658,
+  "flourishing": 0.866765073583482,
+  "trust": 0.4514159655,
+  "found person's goal": 0.0,
+  "first fixed-point tick": 14
+ },
+ "faults|0|fused": {
+  "wide": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": 0.03960896964624801
+  },
+  "local": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": 0.00030630194412515797
+  },
+  "mode": {
+   "recovery ticks": 15,
+   "gate-failure ticks": 0,
+   "flourishing loss": 0.028689074604137915
+  }
+ },
+ "edge|8|joint": {
+  "at goal": 0.75,
+  "CO2 rise ppm/yr": 1.24908690099284,
+  "recognition": 0.7690214582247688,
+  "flourishing": 0.9048787049787453,
+  "trust": 0.6686695,
+  "found person's goal": 0.0,
+  "first fixed-point tick": 26
+ },
+ "edge|9|joint": {
+  "at goal": 0.95,
+  "CO2 rise ppm/yr": 1.2037013509141472,
+  "recognition": 0.7918117702535634,
+  "flourishing": 0.885419446040494,
+  "trust": 0.5545,
+  "found person's goal": 1.0,
+  "first fixed-point tick": 24
+ },
+ "faults|1|lagged": {
+  "wide": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": -0.0002277316498779358
+  },
+  "local": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": -0.00043836065595389775
+  },
+  "mode": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": -0.00022874584156409305
+  }
+ },
+ "faults|1|fused": {
+  "wide": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": -0.042770709133726964
+  },
+  "local": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": -0.000478888960587982
+  },
+  "mode": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": -6.923245887967333e-05
+  }
+ },
+ "faults|2|lagged": {
+  "wide": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": -0.032065267263643865
+  },
+  "local": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": -0.03136687049021309
+  },
+  "mode": {
+   "recovery ticks": 12,
+   "gate-failure ticks": 0,
+   "flourishing loss": -0.03210010881649673
+  }
+ },
+ "faults|2|fused": {
+  "wide": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": 0.007001608466679534
+  },
+  "local": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": 0.00026286214093629745
+  },
+  "mode": {
+   "recovery ticks": 13,
+   "gate-failure ticks": 0,
+   "flourishing loss": 0.01789386030850827
+  }
+ },
+ "faults|3|lagged": {
+  "wide": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": -0.0011509615766965365
+  },
+  "local": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": -0.0003803891823235572
+  },
+  "mode": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": -0.0013121883938435764
+  }
+ },
+ "faults|4|lagged": {
+  "wide": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": -0.002301256643883458
+  },
+  "local": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": -0.0019246318632234515
+  },
+  "mode": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": 0.0012527509061414
+  }
+ },
+ "faults|4|fused": {
+  "wide": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": -0.0033648093313339046
+  },
+  "local": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": -0.0027146043716265522
+  },
+  "mode": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": 0.001281661064086208
+  }
+ },
+ "faults|3|fused": {
+  "wide": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": 0.035922623297838886
+  },
+  "local": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": -0.0004102957796795126
+  },
+  "mode": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": -0.001077680618556438
+  }
+ },
+ "faults|5|lagged": {
+  "wide": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": 0.0010549074972432536
+  },
+  "local": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": -0.00029368420255376115
+  },
+  "mode": {
+   "recovery ticks": 19,
+   "gate-failure ticks": 0,
+   "flourishing loss": -3.6661041044405706e-06
+  }
+ },
+ "faults|5|fused": {
+  "wide": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": -0.009932593112478542
+  },
+  "local": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": 0.0017640642990961908
+  },
+  "mode": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": -0.003817518840853458
+  }
+ },
+ "faults|6|lagged": {
+  "wide": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": -0.0006601319751860934
+  },
+  "local": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": 0.00041915130757480323
+  },
+  "mode": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": -1.4549334492364175e-05
+  }
+ },
+ "faults|7|fused": {
+  "wide": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": -0.001956338353154954
+  },
+  "local": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": -0.0019500015949068673
+  },
+  "mode": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": -0.0011525932966330865
+  }
+ },
+ "faults|6|fused": {
+  "wide": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": 0.014021423745274708
+  },
+  "local": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": 0.00036424710050457775
+  },
+  "mode": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": -0.0003265829760873329
+  }
+ },
+ "faults|7|lagged": {
+  "wide": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": 0.10851122992133908
+  },
+  "local": {
+   "recovery ticks": 19,
+   "gate-failure ticks": 0,
+   "flourishing loss": -0.0021095225195857294
+  },
+  "mode": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": -0.001567713785650864
+  }
+ },
+ "faults|8|lagged": {
+  "wide": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": -0.0002150822656719553
+  },
+  "local": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": -0.006803863879924066
+  },
+  "mode": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": 4.701091085701492e-05
+  }
+ },
+ "edge|0|lagged": {
+  "at goal": 0.7,
+  "CO2 rise ppm/yr": 1.288348967125469,
+  "recognition": 0.8280116651657615,
+  "flourishing": 0.8881416339340055,
+  "trust": 0.558145,
+  "found person's goal": 1.0,
+  "first fixed-point tick": 10
+ },
+ "edge|0|fused": {
+  "at goal": 0.75,
+  "CO2 rise ppm/yr": 1.2891359737938441,
+  "recognition": 0.8289098801798491,
+  "flourishing": 0.8902316872434035,
+  "trust": 0.56919745,
+  "found person's goal": 1.0,
+  "first fixed-point tick": 11
+ },
+ "faults|8|fused": {
+  "wide": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": -0.00024786398120677064
+  },
+  "local": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": 2.817546645194291e-05
+  },
+  "mode": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": 0.0001075181928105895
+  }
+ },
+ "edge|1|lagged": {
+  "at goal": 0.8833333333333333,
+  "CO2 rise ppm/yr": 1.216818701028161,
+  "recognition": 0.8164247981833922,
+  "flourishing": 0.8211442206653432,
+  "trust": 0.49500000000000005,
+  "found person's goal": 1.0,
+  "first fixed-point tick": 15
+ },
+ "faults|9|lagged": {
+  "wide": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": -0.0001705466521757737
+  },
+  "local": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": 0.001164360748446054
+  },
+  "mode": {
+   "recovery ticks": 18,
+   "gate-failure ticks": 0,
+   "flourishing loss": -0.0001215440031608539
+  }
+ },
+ "edge|1|fused": {
+  "at goal": 0.8833333333333333,
+  "CO2 rise ppm/yr": 1.2188185580302726,
+  "recognition": 0.818402125966217,
+  "flourishing": 0.820979436900028,
+  "trust": 0.49500000000000005,
+  "found person's goal": 1.0,
+  "first fixed-point tick": 21
+ },
+ "edge|2|lagged": {
+  "at goal": 0.85,
+  "CO2 rise ppm/yr": 1.2756272512359883,
+  "recognition": 0.8322511110976243,
+  "flourishing": 0.8290340805707195,
+  "trust": 0.549145,
+  "found person's goal": 1.0,
+  "first fixed-point tick": 12
+ },
+ "edge|2|fused": {
+  "at goal": 0.7666666666666667,
+  "CO2 rise ppm/yr": 1.2757965429597369,
+  "recognition": 0.8362328185935279,
+  "flourishing": 0.8822540185489528,
+  "trust": 0.5308025500000001,
+  "found person's goal": 1.0,
+  "first fixed-point tick": 12
+ },
+ "faults|9|fused": {
+  "wide": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": 0.010093992425593732
+  },
+  "local": {
+   "recovery ticks": 22,
+   "gate-failure ticks": 0,
+   "flourishing loss": 0.0009353976105538209
+  },
+  "mode": {
+   "recovery ticks": 19,
+   "gate-failure ticks": 0,
+   "flourishing loss": -0.0009156938668180326
+  }
+ },
+ "edge|3|lagged": {
+  "at goal": 0.9333333333333333,
+  "CO2 rise ppm/yr": 1.2580618532260566,
+  "recognition": 0.8320672622757244,
+  "flourishing": 0.8974411188923171,
+  "trust": 0.631855,
+  "found person's goal": 1.0,
+  "first fixed-point tick": 8
+ },
+ "edge|4|lagged": {
+  "at goal": 0.8666666666666667,
+  "CO2 rise ppm/yr": 1.2316621096596532,
+  "recognition": 0.8010540660310672,
+  "flourishing": 0.8971354450980503,
+  "trust": 0.631855,
+  "found person's goal": 1.0,
+  "first fixed-point tick": 24
+ },
+ "edge|3|fused": {
+  "at goal": 0.9333333333333333,
+  "CO2 rise ppm/yr": 1.2627978593104017,
+  "recognition": 0.8312318631624857,
+  "flourishing": 0.8114378203852546,
+  "trust": 0.45,
+  "found person's goal": 0.0,
+  "first fixed-point tick": 11
+ },
+ "edge|4|fused": {
+  "at goal": 0.8833333333333333,
+  "CO2 rise ppm/yr": 1.2348649117179202,
+  "recognition": 0.805525995755758,
+  "flourishing": 0.8984476894790143,
+  "trust": 0.631855,
+  "found person's goal": 1.0,
+  "first fixed-point tick": 25
+ },
+ "edge|5|lagged": {
+  "at goal": 0.7666666666666667,
+  "CO2 rise ppm/yr": 1.2292108959580927,
+  "recognition": 0.8265617900028324,
+  "flourishing": 0.899323311594778,
+  "trust": 0.631855,
+  "found person's goal": 1.0,
+  "first fixed-point tick": 9
+ },
+ "edge|6|lagged": {
+  "at goal": 0.95,
+  "CO2 rise ppm/yr": 1.2323527724151353,
+  "recognition": 0.846329717188123,
+  "flourishing": 0.8195369223105176,
+  "trust": 0.49500000000000005,
+  "found person's goal": 1.0,
+  "first fixed-point tick": 28
+ },
+ "edge|5|fused": {
+  "at goal": 0.75,
+  "CO2 rise ppm/yr": 1.2378568060866295,
+  "recognition": 0.8259013198350827,
+  "flourishing": 0.824916977180493,
+  "trust": 0.5213305,
+  "found person's goal": 0.0,
+  "first fixed-point tick": 10
+ },
+ "edge|7|lagged": {
+  "at goal": 0.6333333333333333,
+  "CO2 rise ppm/yr": 1.3313572674705008,
+  "recognition": 0.8624350918792284,
+  "flourishing": 0.8996618558766759,
+  "trust": 0.6462669655000001,
+  "found person's goal": 1.0,
+  "first fixed-point tick": 12
+ },
+ "edge|6|fused": {
+  "at goal": 0.85,
+  "CO2 rise ppm/yr": 1.2429969234981975,
+  "recognition": 0.8451348874056867,
+  "flourishing": 0.8062703780814373,
+  "trust": 0.4147695000000001,
+  "found person's goal": 1.0,
+  "first fixed-point tick": 14
+ },
+ "edge|7|fused": {
+  "at goal": 0.9166666666666666,
+  "CO2 rise ppm/yr": 1.3160156096245819,
+  "recognition": 0.863210519410569,
+  "flourishing": 0.8848690095880611,
+  "trust": 0.558145,
+  "found person's goal": 1.0,
+  "first fixed-point tick": 12
+ },
+ "edge|8|lagged": {
+  "at goal": 0.8666666666666667,
+  "CO2 rise ppm/yr": 1.2401906599642172,
+  "recognition": 0.7692542461533977,
+  "flourishing": 0.8882242545170506,
+  "trust": 0.5686695,
+  "found person's goal": 1.0,
+  "first fixed-point tick": 27
+ },
+ "edge|8|fused": {
+  "at goal": 0.8666666666666667,
+  "CO2 rise ppm/yr": 1.2452846987019015,
+  "recognition": 0.7712637709409599,
+  "flourishing": 0.8859567284225429,
+  "trust": 0.558145,
+  "found person's goal": 1.0,
+  "first fixed-point tick": 27
+ },
+ "edge|9|lagged": {
+  "at goal": 0.9166666666666666,
+  "CO2 rise ppm/yr": 1.2099650336309282,
+  "recognition": 0.7911637718777131,
+  "flourishing": 0.8862502278884983,
+  "trust": 0.558145,
+  "found person's goal": 1.0,
+  "first fixed-point tick": 24
+ },
+ "edge|9|fused": {
+  "at goal": 0.43333333333333335,
+  "CO2 rise ppm/yr": 1.2798569256059251,
+  "recognition": 0.7908673138983504,
+  "flourishing": 0.8846073118697383,
+  "trust": 0.5596798382406146,
+  "found person's goal": 1.0,
+  "first fixed-point tick": 23
+ }
+}

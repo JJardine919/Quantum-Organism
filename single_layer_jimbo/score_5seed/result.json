@@ -1,0 +1,311 @@
+{
+ "scores": {
+  "5101": {
+   "FREQ": 83,
+   "RAW+FREQ": 86,
+   "ALL_L0": 88,
+   "NOMATH_L0": 91,
+   "JUNK_L0": 84,
+   "ALL_L0.25": 90,
+   "NOMATH_L0.25": 89,
+   "JUNK_L0.25": 83,
+   "ALL_L0.5": 79,
+   "NOMATH_L0.5": 88,
+   "JUNK_L0.5": 70,
+   "SOCK0_L0.5": 78,
+   "OLDDOOR_L0.5": 58,
+   "OFF_eight_collapses_L0": 89,
+   "OFF_eight_collapses_L0.5": 86,
+   "OFF_jordan_j3o_L0": 86,
+   "OFF_jordan_j3o_L0.5": 78,
+   "OFF_sacred_geometry_L0": 84,
+   "OFF_sacred_geometry_L0.5": 79,
+   "OFF_exceptional_e8_f4_L0": 86,
+   "OFF_exceptional_e8_f4_L0.5": 78,
+   "OFF_sedenion_annihilation_L0": 87,
+   "OFF_sedenion_annihilation_L0.5": 84,
+   "OFF_hadamard_cross_L0": 88,
+   "OFF_hadamard_cross_L0.5": 83,
+   "MOSAIC30_ALL_L0.5": 81
+  },
+  "5102": {
+   "FREQ": 94,
+   "RAW+FREQ": 78,
+   "ALL_L0": 90,
+   "NOMATH_L0": 93,
+   "JUNK_L0": 82,
+   "ALL_L0.25": 82,
+   "NOMATH_L0.25": 88,
+   "JUNK_L0.25": 79,
+   "ALL_L0.5": 74,
+   "NOMATH_L0.5": 80,
+   "JUNK_L0.5": 57,
+   "SOCK0_L0.5": 69,
+   "OLDDOOR_L0.5": 42,
+   "OFF_eight_collapses_L0": 91,
+   "OFF_eight_collapses_L0.5": 77,
+   "OFF_jordan_j3o_L0": 90,
+   "OFF_jordan_j3o_L0.5": 75,
+   "OFF_sacred_geometry_L0": 91,
+   "OFF_sacred_geometry_L0.5": 74,
+   "OFF_exceptional_e8_f4_L0": 89,
+   "OFF_exceptional_e8_f4_L0.5": 71,
+   "OFF_sedenion_annihilation_L0": 87,
+   "OFF_sedenion_annihilation_L0.5": 72,
+   "OFF_hadamard_cross_L0": 89,
+   "OFF_hadamard_cross_L0.5": 71,
+   "MOSAIC30_ALL_L0.5": 75
+  },
+  "5103": {
+   "FREQ": 91,
+   "RAW+FREQ": 95,
+   "ALL_L0": 97,
+   "NOMATH_L0": 98,
+   "JUNK_L0": 87,
+   "ALL_L0.25": 94,
+   "NOMATH_L0.25": 93,
+   "JUNK_L0.25": 74,
+   "ALL_L0.5": 86,
+   "NOMATH_L0.5": 87,
+   "JUNK_L0.5": 70,
+   "SOCK0_L0.5": 82,
+   "OLDDOOR_L0.5": 55,
+   "OFF_eight_collapses_L0": 97,
+   "OFF_eight_collapses_L0.5": 89,
+   "OFF_jordan_j3o_L0": 96,
+   "OFF_jordan_j3o_L0.5": 91,
+   "OFF_sacred_geometry_L0": 93,
+   "OFF_sacred_geometry_L0.5": 85,
+   "OFF_exceptional_e8_f4_L0": 97,
+   "OFF_exceptional_e8_f4_L0.5": 85,
+   "OFF_sedenion_annihilation_L0": 100,
+   "OFF_sedenion_annihilation_L0.5": 90,
+   "OFF_hadamard_cross_L0": 98,
+   "OFF_hadamard_cross_L0.5": 90,
+   "MOSAIC30_ALL_L0.5": 90
+  },
+  "5104": {
+   "FREQ": 86,
+   "RAW+FREQ": 76,
+   "ALL_L0": 79,
+   "NOMATH_L0": 86,
+   "JUNK_L0": 85,
+   "ALL_L0.25": 81,
+   "NOMATH_L0.25": 84,
+   "JUNK_L0.25": 71,
+   "ALL_L0.5": 74,
+   "NOMATH_L0.5": 69,
+   "JUNK_L0.5": 55,
+   "SOCK0_L0.5": 74,
+   "OLDDOOR_L0.5": 48,
+   "OFF_eight_collapses_L0": 82,
+   "OFF_eight_collapses_L0.5": 73,
+   "OFF_jordan_j3o_L0": 85,
+   "OFF_jordan_j3o_L0.5": 71,
+   "OFF_sacred_geometry_L0": 81,
+   "OFF_sacred_geometry_L0.5": 76,
+   "OFF_exceptional_e8_f4_L0": 79,
+   "OFF_exceptional_e8_f4_L0.5": 68,
+   "OFF_sedenion_annihilation_L0": 85,
+   "OFF_sedenion_annihilation_L0.5": 75,
+   "OFF_hadamard_cross_L0": 86,
+   "OFF_hadamard_cross_L0.5": 77,
+   "MOSAIC30_ALL_L0.5": 69
+  },
+  "5105": {
+   "FREQ": 94,
+   "RAW+FREQ": 85,
+   "ALL_L0": 81,
+   "NOMATH_L0": 85,
+   "JUNK_L0": 78,
+   "ALL_L0.25": 79,
+   "NOMATH_L0.25": 81,
+   "JUNK_L0.25": 79,
+   "ALL_L0.5": 74,
+   "NOMATH_L0.5": 77,
+   "JUNK_L0.5": 69,
+   "SOCK0_L0.5": 73,
+   "OLDDOOR_L0.5": 47,
+   "OFF_eight_collapses_L0": 83,
+   "OFF_eight_collapses_L0.5": 75,
+   "OFF_jordan_j3o_L0": 84,
+   "OFF_jordan_j3o_L0.5": 79,
+   "OFF_sacred_geometry_L0": 76,
+   "OFF_sacred_geometry_L0.5": 74,
+   "OFF_exceptional_e8_f4_L0": 78,
+   "OFF_exceptional_e8_f4_L0.5": 71,
+   "OFF_sedenion_annihilation_L0": 86,
+   "OFF_sedenion_annihilation_L0.5": 71,
+   "OFF_hadamard_cross_L0": 80,
+   "OFF_hadamard_cross_L0.5": 78,
+   "MOSAIC30_ALL_L0.5": 75
+  }
+ },
+ "bar": {
+  "5101": 86,
+  "5102": 94,
+  "5103": 95,
+  "5104": 86,
+  "5105": 94
+ },
+ "passing_seeds": {
+  "ALL_L0": 0,
+  "NOMATH_L0": 1,
+  "ALL_L0.25": 0,
+  "NOMATH_L0.25": 0,
+  "ALL_L0.5": 0,
+  "NOMATH_L0.5": 0,
+  "OFF_eight_collapses_L0": 0,
+  "OFF_eight_collapses_L0.5": 0,
+  "OFF_jordan_j3o_L0": 0,
+  "OFF_jordan_j3o_L0.5": 0,
+  "OFF_sacred_geometry_L0": 0,
+  "OFF_sacred_geometry_L0.5": 0,
+  "OFF_exceptional_e8_f4_L0": 0,
+  "OFF_exceptional_e8_f4_L0.5": 0,
+  "OFF_sedenion_annihilation_L0": 1,
+  "OFF_sedenion_annihilation_L0.5": 0,
+  "OFF_hadamard_cross_L0": 0,
+  "OFF_hadamard_cross_L0.5": 0
+ },
+ "sockets": "SOCKETS DO NOT EARN",
+ "pieces": {
+  "eight_collapses_L0": {
+   "delta_per_seed": [
+    1,
+    1,
+    0,
+    3,
+    2
+   ],
+   "sum": 7,
+   "verdict": "UNDETERMINED"
+  },
+  "jordan_j3o_L0": {
+   "delta_per_seed": [
+    -2,
+    0,
+    -1,
+    6,
+    3
+   ],
+   "sum": 6,
+   "verdict": "UNDETERMINED"
+  },
+  "sacred_geometry_L0": {
+   "delta_per_seed": [
+    -4,
+    1,
+    -4,
+    2,
+    -5
+   ],
+   "sum": -10,
+   "verdict": "UNDETERMINED"
+  },
+  "exceptional_e8_f4_L0": {
+   "delta_per_seed": [
+    -2,
+    -1,
+    0,
+    0,
+    -3
+   ],
+   "sum": -6,
+   "verdict": "UNDETERMINED"
+  },
+  "sedenion_annihilation_L0": {
+   "delta_per_seed": [
+    -1,
+    -3,
+    3,
+    6,
+    5
+   ],
+   "sum": 10,
+   "verdict": "UNDETERMINED"
+  },
+  "hadamard_cross_L0": {
+   "delta_per_seed": [
+    0,
+    -1,
+    1,
+    7,
+    -1
+   ],
+   "sum": 6,
+   "verdict": "UNDETERMINED"
+  },
+  "eight_collapses_L0.5": {
+   "delta_per_seed": [
+    7,
+    3,
+    3,
+    -1,
+    1
+   ],
+   "sum": 13,
+   "verdict": "UNDETERMINED"
+  },
+  "jordan_j3o_L0.5": {
+   "delta_per_seed": [
+    -1,
+    1,
+    5,
+    -3,
+    5
+   ],
+   "sum": 7,
+   "verdict": "UNDETERMINED"
+  },
+  "sacred_geometry_L0.5": {
+   "delta_per_seed": [
+    0,
+    0,
+    -1,
+    2,
+    0
+   ],
+   "sum": 1,
+   "verdict": "UNDETERMINED"
+  },
+  "exceptional_e8_f4_L0.5": {
+   "delta_per_seed": [
+    -1,
+    -3,
+    -1,
+    -6,
+    -3
+   ],
+   "sum": -14,
+   "verdict": "UNDETERMINED"
+  },
+  "sedenion_annihilation_L0.5": {
+   "delta_per_seed": [
+    5,
+    -2,
+    4,
+    1,
+    -3
+   ],
+   "sum": 5,
+   "verdict": "UNDETERMINED"
+  },
+  "hadamard_cross_L0.5": {
+   "delta_per_seed": [
+    4,
+    -3,
+    4,
+    3,
+    4
+   ],
+   "sum": 12,
+   "verdict": "DRAGS"
+  }
+ },
+ "worst_piece": {
+  "L0": "sedenion_annihilation",
+  "L0.5": "eight_collapses"
+ },
+ "carry": "NO CLEAR CARRY SETTING (shape job)"
+}

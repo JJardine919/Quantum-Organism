@@ -1,0 +1,7 @@
+LOCK written 2026-12-23T15:18:02-06:00 BEFORE any test-seed data or Jimbo arm
+08362fc6796b5419b4e9d4fdba2064858084d3a710f3830240275b7d5cec839a  score_stream.py
+cc08260c9d03bebc54efd504d8532f7c2bacc81b362e540faaf652fa2ecd0d1b  CALIBRATION.txt
+34d5066575813feb3f2311c1f1f05c9c1e02ee1868f07c5751d175ebba30c34e  CAL_attempt1.txt
+46f63ed1c7b312ae2d2773e144bf3e95201e2a1baf9ecc18847dbe04969cb390  ../single_layer_jimbo.py
+e68ae128398eba82d8e07ae7255ffcb598deaca16515c44ad329b9584f27d647  ../single_layer_jimbo_as_received.py
+56f8ccd844ae603ecd8e35900fb3128534928e499f580da9534f5c9662bbe436  ../score/score_jimbo.py

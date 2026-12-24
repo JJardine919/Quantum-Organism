@@ -1,0 +1,67 @@
+done ('faults', 4, 'birth')
+done ('faults', 5, 'birth')
+done ('faults', 1, 'birth')
+done ('faults', 3, 'birth')
+done ('faults', 0, 'birth')
+done ('faults', 2, 'birth')
+done ('edge', 0, 'birth')
+done ('edge', 1, 'birth')
+done ('edge', 3, 'birth')
+done ('edge', 2, 'birth')
+done ('faults', 6, 'birth')
+done ('faults', 7, 'birth')
+done ('faults', 8, 'birth')
+done ('faults', 9, 'birth')
+done ('edge', 4, 'birth')
+done ('edge', 5, 'birth')
+done ('edge', 6, 'birth')
+done ('edge', 7, 'birth')
+done ('edge', 8, 'birth')
+done ('edge', 9, 'birth')
+Birth vs others, edge, no faults, 60 ticks, seeds 0-9
+
+metric                         birth    lagged  birth better on
+at goal                        0.802     0.837  1/10 (7 ties)
+CO2 rise ppm/yr                1.257     1.251  2/10
+recognition                    0.820     0.821  4/10
+flourishing                    0.866     0.873  5/10
+trust                          0.572     0.577  3/10 (5 ties)
+found person's goal            0.900     1.000  0/10 (9 ties)
+first fixed-point tick        19.000    16.900  3/10
+
+metric                         birth     joint  birth better on
+at goal                        0.802     0.767  4/10 (4 ties)
+CO2 rise ppm/yr                1.257     1.257  3/10
+recognition                    0.820     0.821  6/10
+flourishing                    0.866     0.871  4/10
+trust                          0.572     0.567  4/10 (3 ties)
+found person's goal            0.900     0.700  2/10 (8 ties)
+first fixed-point tick        19.000    18.500  3/10 (2 ties)
+
+metric                         birth     fused  birth better on
+at goal                        0.802     0.803  3/10 (2 ties)
+CO2 rise ppm/yr                1.257     1.260  5/10
+recognition                    0.820     0.822  3/10
+flourishing                    0.866     0.859  7/10
+trust                          0.572     0.529  5/10 (3 ties)
+found person's goal            0.900     0.800  1/10 (9 ties)
+first fixed-point tick        19.000    16.600  2/10 (4 ties)
+
+== faults: wide ==
+metric                         birth    lagged  birth better on
+recovery ticks                22.000    22.000  0/10 (10 ties)
+gate-failure ticks             0.000     0.000  0/10 (10 ties)
+flourishing loss               0.005     0.007  6/10
+
+== faults: local ==
+metric                         birth    lagged  birth better on
+recovery ticks                21.700    21.700  0/10 (10 ties)
+gate-failure ticks             0.000     0.000  0/10 (10 ties)
+flourishing loss               0.000    -0.004  4/10
+
+== faults: mode ==
+metric                         birth    lagged  birth better on
+recovery ticks                20.300    19.600  0/10 (8 ties)
+gate-failure ticks             0.000     0.000  0/10 (10 ties)
+flourishing loss              -0.003    -0.003  7/10
+

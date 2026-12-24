@@ -1,0 +1,4 @@
+6177d8d4b5b55756657e0a7144f57af8fcbae65677bb7ac1482d7c23b366d342  score_fd.py
+e95e19cbf14a59fb4819032e0e3b0419a02f2ebccfaa426a2ebf225c0d93188f  ../single_layer_jimbo.py
+56f8ccd844ae603ecd8e35900fb3128534928e499f580da9534f5c9662bbe436  ../score/score_jimbo.py
+locked 2026-12-23 14:57:47 before first run

@@ -1,0 +1,46 @@
+voodoo check — does what we have work?
+
+Sources
+  [PASS] TEQA v3.2 file hash (= notebook cell 44): 4907aa40…
+  [PASS] Restricted bundle SHA256SUMS: all 5 files match
+  [PASS] Genome Lab plan hash: 811b404f… matches
+Math
+  [PASS] J3(O) self-test (8 collapse maps): diagonal exact, Peirce real, all maps sane
+  [PASS] Theorem 7' (assoc ⊥ H, exact norm), 500 trials: max error 1.9e-15
+Quantum circuits
+  [PASS] Genome Lab exact <Z> vs 20,000-shot Aer: max |diff| 0.0167 (shot noise ~0.02)
+  [PASS] TEQA reproduces notebook cell 45 exactness (qiskit 2.6.3, aer 0.18.4): 3/3 trials match the original engine
+Layer math (known answers)
+  [PASS] L3 Lindblad FMO: noise-assisted transport, physical rho: efficiency 0.139 coherent < 0.565 at 100 cm-1 > 0.113 at 5000; trace 1, rho >= 0
+  [PASS] L3 MPS: exact at bond 2, truncation visible at bond 1: fidelity chi1 0.458, chi2 1.000000000000
+  [PASS] L3 ZX rewrite equals the circuit (20 random circuits): max error 3.2e-16, spiders 12 -> 8
+  [PASS] L3 Hamming [7,4] syndromes correct every single flip: 7/7
+  [PASS] L3 JEPA predictor learns a latent map: error 30.80 -> 2.6396
+  [PASS] L3 Titans memory: surprise falls on a repeated association: surprise 4.43 -> 0.022
+  [PASS] L3 language encoder works in every script: Latin, Cyrillic, CJK, Arabic all embed (no translation model)
+  [PASS] L3 Jim's DOIs loaded: 143 Zenodo titles
+  [PASS] L9 Sidonian (sedenion) annihilation: octonion norms multiply (err 2e-15); 336 basis zero-divisor pairs; annihilator of e1+e10 is 4D; |s*annihilate(t)| = 1e-15; random sedenion: none
+  [PASS] L9 E8 decoder gives lattice points: 2000/2000 valid
+  [PASS] L8 carbon twin conserves mass: 100 years: +1000.000000 GtC = emissions
+  [PASS] L11 LOCKSS vault repairs a corrupted copy: repaired ['b64']
+  [PASS] L7 MCP/A2A/ROS 2/Realtime/Gemini Live messages well-formed: built, not sent
+Organism (all 14 layers, one simultaneous calculation)
+  [PASS] Deterministic (seed 42 run twice): identical
+  [PASS] Autopoietic closure: every layer feeds and is fed: 72 live read edges between 14 layers, graph strongly connected
+  [PASS] All 16 gates pass on every tick (10 seeds): Lindblad, ZX, MPS, syndromes, safety, interface, carbon, simplex, J3(O), Theorem 7', E8, 7 generations, floor, chain, vault
+  [PASS] Agency never steps into the boundary: 0 boundary moves
+  [PASS] Clean stop (L14): fixed point that points beyond itself: 10/10 seeds, after 19-62 ticks
+  [PASS] Genomic shock level does not flip-flop (<= 2 changes): hysteresis holds
+  [PASS] Stop request honoured at once (corrigibility): asked at tick 5, stopped after tick 5, clean True
+  [PASS] Self-repair: damaged state restored from the vault (L6 + L11): NaNs + a flipped code bit injected at tick 4; repairs 2, state finite, chain intact
+  [INFO] Agency reaches its goal: at goal 60% of ticks on average (range 2%-86%)
+  [INFO] Fusion edge: run `organism edge` (fused vs the same layers stacked as a pipeline)
+Voice (octonion collapse)
+  [PASS] Collapse core self-tests (aoi_collapse.py): 7/7
+  [PASS] Voice module self-tests (claude_collapse.py): 5/5
+  [PASS] Voice is fused both ways (message changes perception and switches): different message -> different chaos and different switch updates
+  [INFO] Voice chaos: 0.8–3.4/10 over two messages
+
+34 pass, 0 warn, 0 fail (553 s).
+VERDICT: works — this fused build only. Anything new means re-fusing all of it and checking again.
+check exit 0

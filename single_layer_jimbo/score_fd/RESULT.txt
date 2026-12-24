@@ -1,0 +1,15 @@
+Front-door rebuild test, 2026-12-23 (rules: score_fd.py, hash: LOCK.txt). shapes, chance 30/150
+
+  arm            dev(43)   test(44)
+  FREQ            80/150    83/150
+  RAW+FREQ        72/150    85/150
+  OLD_DOOR        51/150    51/150
+  FD_NONE         74/150    72/150
+  FD_ALL          85/150    75/150
+  FD_NO_MATH      81/150    81/150
+  FD_SCRAMBLE     66/150    58/150
+  FD_ALL_LAM0     82/150    79/150
+
+VERDICT: FRONT DOOR FIXED, SOCKETS STILL DON'T EARN
+MATH CORE: MATH CORE DOES NOT EARN
+FD_ALL_LAM0 is diagnostic only.

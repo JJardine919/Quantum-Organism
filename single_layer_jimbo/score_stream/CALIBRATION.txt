@@ -1,0 +1,7 @@
+CALIBRATION seed 6200 (bars only, no Jimbo arm, before the lock). Chance 50/150.
+  FREQ                     56
+  RAW+FREQ                 84
+  EMA_L0.25_FREQ           55
+  EMA_L0.25_RAW+FREQ       94
+  EMA_L0.5_FREQ            55
+  EMA_L0.5_RAW+FREQ        91

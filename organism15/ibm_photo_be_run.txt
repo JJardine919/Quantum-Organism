@@ -1,0 +1,12 @@
+qiskit_runtime_service.__init__:WARNING:2026-12-19 01:42:04,961: Instance was not set at service instantiation. Free and trial plan instances will be prioritized. Based on the following filters: (tags: None, region: us-east, eu-de), and available plans: (open), the available account instances are: open-instance. If you need a specific instance set it explicitly either by using a saved account with a saved default instance or passing it in directly to QiskitRuntimeService(). Alternatively, pass instance='auto' or save it to your account for auto-selection without warning.
+qiskit_runtime_service.backends:WARNING:2026-12-19 01:42:04,961: Using instance: open-instance, plan: open
+qiskit_runtime_service.backends:WARNING:2026-12-19 01:42:06,561: Using instance: open-instance, plan: open
+job dcj3aju3bgfs73doh2e0 on ibm_kingston, 6 circuits x 8192 shots
+seeded_0    flow TVD 0.143 (uniform guess 0.570) | P(anc=0) 0.614 vs exact 0.650 | 2q gates 44, depth 185
+seeded_1    flow TVD 0.102 (uniform guess 0.551) | P(anc=0) 0.576 vs exact 0.619 | 2q gates 47, depth 194
+seeded_2    flow TVD 0.088 (uniform guess 0.531) | P(anc=0) 0.619 vs exact 0.650 | 2q gates 47, depth 194
+seeded_3    flow TVD 0.105 (uniform guess 0.528) | P(anc=0) 0.526 vs exact 0.529 | 2q gates 47, depth 194
+site1_only  flow TVD 0.196 (uniform guess 0.631) | P(anc=0) 0.199 vs exact 0.135 | 2q gates 44, depth 185
+even        flow TVD 0.121 (uniform guess 0.534) | P(anc=0) 0.577 vs exact 0.604 | 2q gates 48, depth 191
+chip beats the uniform guess on 6/6; mean TVD 0.126
+saved ibm_photo_be_ibm_kingston_20261219-014346.json

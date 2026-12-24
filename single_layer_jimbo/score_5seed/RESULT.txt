@@ -1,0 +1,70 @@
+Five-seed locked ablation, single-layer Jimbo v2 (SCAFFOLD), 2026-12-23. rules: score_5seed.py, hash: LOCK.txt
+Job: shapes only, 150 windows/seed, chance 30. Mosaic steps 6 (MOSAIC30 = side check).
+
+  arm                                 5101   5102   5103   5104   5105    sum
+  FREQ                                  83     94     91     86     94    448
+  RAW+FREQ                              86     78     95     76     85    420
+  ALL_L0                                88     90     97     79     81    435
+  NOMATH_L0                             91     93     98     86     85    453
+  JUNK_L0                               84     82     87     85     78    416
+  ALL_L0.25                             90     82     94     81     79    426
+  NOMATH_L0.25                          89     88     93     84     81    435
+  JUNK_L0.25                            83     79     74     71     79    386
+  ALL_L0.5                              79     74     86     74     74    387
+  NOMATH_L0.5                           88     80     87     69     77    401
+  JUNK_L0.5                             70     57     70     55     69    321
+  SOCK0_L0.5                            78     69     82     74     73    376
+  OLDDOOR_L0.5                          58     42     55     48     47    250
+  OFF_eight_collapses_L0                89     91     97     82     83    442
+  OFF_eight_collapses_L0.5              86     77     89     73     75    400
+  OFF_jordan_j3o_L0                     86     90     96     85     84    441
+  OFF_jordan_j3o_L0.5                   78     75     91     71     79    394
+  OFF_sacred_geometry_L0                84     91     93     81     76    425
+  OFF_sacred_geometry_L0.5              79     74     85     76     74    388
+  OFF_exceptional_e8_f4_L0              86     89     97     79     78    429
+  OFF_exceptional_e8_f4_L0.5            78     71     85     68     71    373
+  OFF_sedenion_annihilation_L0          87     87    100     85     86    445
+  OFF_sedenion_annihilation_L0.5        84     72     90     75     71    392
+  OFF_hadamard_cross_L0                 88     89     98     86     80    441
+  OFF_hadamard_cross_L0.5               83     71     90     77     78    399
+  MOSAIC30_ALL_L0.5                     81     75     90     69     75    390
+  BAR = max(FREQ, RAW+FREQ)             86     94     95     86     94
+
+seeds (of 5) where candidate beat BAR+5 AND same-carry JUNK+5:
+  NOMATH_L0                         1/5
+  OFF_sedenion_annihilation_L0      1/5
+  ALL_L0                            0/5
+  ALL_L0.25                         0/5
+  NOMATH_L0.25                      0/5
+  ALL_L0.5                          0/5
+  NOMATH_L0.5                       0/5
+  OFF_eight_collapses_L0            0/5
+  OFF_eight_collapses_L0.5          0/5
+  OFF_jordan_j3o_L0                 0/5
+  OFF_jordan_j3o_L0.5               0/5
+  OFF_sacred_geometry_L0            0/5
+  OFF_sacred_geometry_L0.5          0/5
+  OFF_exceptional_e8_f4_L0          0/5
+  OFF_exceptional_e8_f4_L0.5        0/5
+  OFF_sedenion_annihilation_L0.5    0/5
+  OFF_hadamard_cross_L0             0/5
+  OFF_hadamard_cross_L0.5           0/5
+
+math pieces: delta = piece off minus all on, per seed (positive = piece costs points)
+  eight_collapses_L0                [1, 1, 0, 3, 2]  sum +7  UNDETERMINED
+  jordan_j3o_L0                     [-2, 0, -1, 6, 3]  sum +6  UNDETERMINED
+  sacred_geometry_L0                [-4, 1, -4, 2, -5]  sum -10  UNDETERMINED
+  exceptional_e8_f4_L0              [-2, -1, 0, 0, -3]  sum -6  UNDETERMINED
+  sedenion_annihilation_L0          [-1, -3, 3, 6, 5]  sum +10  UNDETERMINED
+  hadamard_cross_L0                 [0, -1, 1, 7, -1]  sum +6  UNDETERMINED
+  eight_collapses_L0.5              [7, 3, 3, -1, 1]  sum +13  UNDETERMINED
+  jordan_j3o_L0.5                   [-1, 1, 5, -3, 5]  sum +7  UNDETERMINED
+  sacred_geometry_L0.5              [0, 0, -1, 2, 0]  sum +1  UNDETERMINED
+  exceptional_e8_f4_L0.5            [-1, -3, -1, -6, -3]  sum -14  UNDETERMINED
+  sedenion_annihilation_L0.5        [5, -2, 4, 1, -3]  sum +5  UNDETERMINED
+  hadamard_cross_L0.5               [4, -3, 4, 3, 4]  sum +12  DRAGS
+
+VERDICT SOCKETS: SOCKETS DO NOT EARN
+COSTLIEST PIECE: carry 0 -> sedenion_annihilation; carry 0.5 -> eight_collapses
+VERDICT CARRY: NO CLEAR CARRY SETTING (shape job)
+Stream job (leak/drift): NOT TESTED, no generator on this box.

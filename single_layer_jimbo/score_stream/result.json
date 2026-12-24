@@ -1,0 +1,296 @@
+{
+ "scores": {
+  "6211": {
+   "FREQ": 67,
+   "RAW+FREQ": 93,
+   "EMA_L0.25_FREQ": 64,
+   "EMA_L0.25_RAW+FREQ": 99,
+   "EMA_L0.5_FREQ": 66,
+   "EMA_L0.5_RAW+FREQ": 98,
+   "ALL_L0": 66,
+   "NOMATH_L0": 66,
+   "JUNK_L0": 58,
+   "OFF_hadamard_cross_L0": 68,
+   "OFF_sedenion_annihilation_L0": 68,
+   "OFF_exceptional_e8_f4_L0": 66,
+   "ALL_L0.25": 70,
+   "NOMATH_L0.25": 71,
+   "JUNK_L0.25": 58,
+   "OFF_hadamard_cross_L0.25": 69,
+   "OFF_sedenion_annihilation_L0.25": 71,
+   "OFF_exceptional_e8_f4_L0.25": 69,
+   "ALL_L0.5": 71,
+   "NOMATH_L0.5": 73,
+   "JUNK_L0.5": 53,
+   "OFF_hadamard_cross_L0.5": 71,
+   "OFF_sedenion_annihilation_L0.5": 70,
+   "OFF_exceptional_e8_f4_L0.5": 71,
+   "SOCK0_L0.5": 60,
+   "OLDDOOR_L0.5": 89
+  },
+  "6212": {
+   "FREQ": 73,
+   "RAW+FREQ": 105,
+   "EMA_L0.25_FREQ": 79,
+   "EMA_L0.25_RAW+FREQ": 112,
+   "EMA_L0.5_FREQ": 90,
+   "EMA_L0.5_RAW+FREQ": 120,
+   "ALL_L0": 69,
+   "NOMATH_L0": 75,
+   "JUNK_L0": 72,
+   "OFF_hadamard_cross_L0": 69,
+   "OFF_sedenion_annihilation_L0": 71,
+   "OFF_exceptional_e8_f4_L0": 72,
+   "ALL_L0.25": 73,
+   "NOMATH_L0.25": 79,
+   "JUNK_L0.25": 79,
+   "OFF_hadamard_cross_L0.25": 74,
+   "OFF_sedenion_annihilation_L0.25": 74,
+   "OFF_exceptional_e8_f4_L0.25": 74,
+   "ALL_L0.5": 78,
+   "NOMATH_L0.5": 87,
+   "JUNK_L0.5": 92,
+   "OFF_hadamard_cross_L0.5": 81,
+   "OFF_sedenion_annihilation_L0.5": 82,
+   "OFF_exceptional_e8_f4_L0.5": 81,
+   "SOCK0_L0.5": 97,
+   "OLDDOOR_L0.5": 99
+  },
+  "6213": {
+   "FREQ": 78,
+   "RAW+FREQ": 97,
+   "EMA_L0.25_FREQ": 88,
+   "EMA_L0.25_RAW+FREQ": 104,
+   "EMA_L0.5_FREQ": 95,
+   "EMA_L0.5_RAW+FREQ": 106,
+   "ALL_L0": 83,
+   "NOMATH_L0": 80,
+   "JUNK_L0": 74,
+   "OFF_hadamard_cross_L0": 79,
+   "OFF_sedenion_annihilation_L0": 77,
+   "OFF_exceptional_e8_f4_L0": 80,
+   "ALL_L0.25": 82,
+   "NOMATH_L0.25": 86,
+   "JUNK_L0.25": 84,
+   "OFF_hadamard_cross_L0.25": 85,
+   "OFF_sedenion_annihilation_L0.25": 78,
+   "OFF_exceptional_e8_f4_L0.25": 83,
+   "ALL_L0.5": 86,
+   "NOMATH_L0.5": 88,
+   "JUNK_L0.5": 91,
+   "OFF_hadamard_cross_L0.5": 92,
+   "OFF_sedenion_annihilation_L0.5": 82,
+   "OFF_exceptional_e8_f4_L0.5": 88,
+   "SOCK0_L0.5": 91,
+   "OLDDOOR_L0.5": 96
+  },
+  "6214": {
+   "FREQ": 73,
+   "RAW+FREQ": 95,
+   "EMA_L0.25_FREQ": 76,
+   "EMA_L0.25_RAW+FREQ": 102,
+   "EMA_L0.5_FREQ": 81,
+   "EMA_L0.5_RAW+FREQ": 103,
+   "ALL_L0": 67,
+   "NOMATH_L0": 71,
+   "JUNK_L0": 68,
+   "OFF_hadamard_cross_L0": 66,
+   "OFF_sedenion_annihilation_L0": 67,
+   "OFF_exceptional_e8_f4_L0": 68,
+   "ALL_L0.25": 74,
+   "NOMATH_L0.25": 72,
+   "JUNK_L0.25": 72,
+   "OFF_hadamard_cross_L0.25": 73,
+   "OFF_sedenion_annihilation_L0.25": 70,
+   "OFF_exceptional_e8_f4_L0.25": 70,
+   "ALL_L0.5": 79,
+   "NOMATH_L0.5": 77,
+   "JUNK_L0.5": 75,
+   "OFF_hadamard_cross_L0.5": 74,
+   "OFF_sedenion_annihilation_L0.5": 79,
+   "OFF_exceptional_e8_f4_L0.5": 76,
+   "SOCK0_L0.5": 80,
+   "OLDDOOR_L0.5": 89
+  },
+  "6215": {
+   "FREQ": 73,
+   "RAW+FREQ": 89,
+   "EMA_L0.25_FREQ": 73,
+   "EMA_L0.25_RAW+FREQ": 98,
+   "EMA_L0.5_FREQ": 77,
+   "EMA_L0.5_RAW+FREQ": 104,
+   "ALL_L0": 74,
+   "NOMATH_L0": 69,
+   "JUNK_L0": 70,
+   "OFF_hadamard_cross_L0": 76,
+   "OFF_sedenion_annihilation_L0": 72,
+   "OFF_exceptional_e8_f4_L0": 73,
+   "ALL_L0.25": 76,
+   "NOMATH_L0.25": 72,
+   "JUNK_L0.25": 73,
+   "OFF_hadamard_cross_L0.25": 78,
+   "OFF_sedenion_annihilation_L0.25": 71,
+   "OFF_exceptional_e8_f4_L0.25": 76,
+   "ALL_L0.5": 77,
+   "NOMATH_L0.5": 77,
+   "JUNK_L0.5": 76,
+   "OFF_hadamard_cross_L0.5": 76,
+   "OFF_sedenion_annihilation_L0.5": 72,
+   "OFF_exceptional_e8_f4_L0.5": 77,
+   "SOCK0_L0.5": 80,
+   "OLDDOOR_L0.5": 75
+  }
+ },
+ "bar_nocarry": {
+  "6211": 93,
+  "6212": 105,
+  "6213": 97,
+  "6214": 95,
+  "6215": 89
+ },
+ "bar_ema": {
+  "L0.25": {
+   "6211": 99,
+   "6212": 112,
+   "6213": 104,
+   "6214": 102,
+   "6215": 98
+  },
+  "L0.5": {
+   "6211": 98,
+   "6212": 120,
+   "6213": 106,
+   "6214": 103,
+   "6215": 104
+  }
+ },
+ "bar_all": {
+  "6211": 99,
+  "6212": 120,
+  "6213": 106,
+  "6214": 103,
+  "6215": 104
+ },
+ "passing_seeds": {
+  "ALL_L0": 0,
+  "NOMATH_L0": 0,
+  "OFF_hadamard_cross_L0": 0,
+  "OFF_sedenion_annihilation_L0": 0,
+  "OFF_exceptional_e8_f4_L0": 0,
+  "ALL_L0.25": 0,
+  "NOMATH_L0.25": 0,
+  "OFF_hadamard_cross_L0.25": 0,
+  "OFF_sedenion_annihilation_L0.25": 0,
+  "OFF_exceptional_e8_f4_L0.25": 0,
+  "ALL_L0.5": 0,
+  "NOMATH_L0.5": 0,
+  "OFF_hadamard_cross_L0.5": 0,
+  "OFF_sedenion_annihilation_L0.5": 0,
+  "OFF_exceptional_e8_f4_L0.5": 0
+ },
+ "V0": "AVERAGING HELPS: this is a carry job",
+ "V1": "NO CLEAR CARRY SETTING (stream job)",
+ "V2": {},
+ "V3": "SOCKETS DO NOT EARN (stream job)",
+ "pieces": {
+  "hadamard_cross_L0": {
+   "delta_per_seed": [
+    2,
+    0,
+    -4,
+    -1,
+    2
+   ],
+   "sum": -1,
+   "verdict": "UNDETERMINED"
+  },
+  "sedenion_annihilation_L0": {
+   "delta_per_seed": [
+    2,
+    2,
+    -6,
+    0,
+    -2
+   ],
+   "sum": -4,
+   "verdict": "UNDETERMINED"
+  },
+  "exceptional_e8_f4_L0": {
+   "delta_per_seed": [
+    0,
+    3,
+    -3,
+    1,
+    -1
+   ],
+   "sum": 0,
+   "verdict": "UNDETERMINED"
+  },
+  "hadamard_cross_L0.25": {
+   "delta_per_seed": [
+    -1,
+    1,
+    3,
+    -1,
+    2
+   ],
+   "sum": 4,
+   "verdict": "UNDETERMINED"
+  },
+  "sedenion_annihilation_L0.25": {
+   "delta_per_seed": [
+    1,
+    1,
+    -4,
+    -4,
+    -5
+   ],
+   "sum": -11,
+   "verdict": "UNDETERMINED"
+  },
+  "exceptional_e8_f4_L0.25": {
+   "delta_per_seed": [
+    -1,
+    1,
+    1,
+    -4,
+    0
+   ],
+   "sum": -3,
+   "verdict": "UNDETERMINED"
+  },
+  "hadamard_cross_L0.5": {
+   "delta_per_seed": [
+    0,
+    3,
+    6,
+    -5,
+    -1
+   ],
+   "sum": 3,
+   "verdict": "UNDETERMINED"
+  },
+  "sedenion_annihilation_L0.5": {
+   "delta_per_seed": [
+    -1,
+    4,
+    -4,
+    0,
+    -5
+   ],
+   "sum": -6,
+   "verdict": "UNDETERMINED"
+  },
+  "exceptional_e8_f4_L0.5": {
+   "delta_per_seed": [
+    0,
+    3,
+    2,
+    -3,
+    0
+   ],
+   "sum": 2,
+   "verdict": "UNDETERMINED"
+  }
+ }
+}

@@ -1,0 +1,16 @@
+A. width: exact statevector, depth 1 (the chip circuit, cut to n qubits); budget 240s, 2.5 GB
+  16 qubits: 0.15s, state 1.0 MB
+  18 qubits: 0.13s, state 4.0 MB
+  20 qubits: 0.20s, state 16.0 MB
+  22 qubits: 0.26s, state 64.0 MB
+  24 qubits: 2.84s, state 256.0 MB
+  26 qubits: 11.73s, state 1.0 GB
+  {'method': 'statevector', 'width': 28, 'depth': 1, 'fail': "out of memory or crashed (qiskit.exceptions.QiskitError: 'ERROR:  [Experiment 0] Cannot allocate memory by posix_memalign ,  ERROR: Cannot allocate memory by posix_memalign')", 'seconds': 1.1754629700008081}
+B. depth: all 42 qubits, exact MPS; budget 240s, 2.5 GB
+  depth 1: 20 CX, 0.00s, max bond 8, MPS 11.6 KB, max diff vs organism 9.4e-13
+  depth 2: 81 CX, 0.05s, max bond 48, MPS 266.7 KB
+  depth 3: 122 CX, 3.57s, max bond 304, MPS 5.6 MB
+  depth 4: 162 CX, 26.35s, max bond 623, MPS 26.3 MB
+  depth 5: 203 CX, 116.20s, max bond 843, MPS 37.1 MB
+  {'method': 'matrix_product_state', 'width': 42, 'depth': 6, 'fail': 'over 240s time budget'}
+saved runs/scaling_2026-12-18_051545/scaling_result.json

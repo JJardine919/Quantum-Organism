@@ -1,0 +1,43 @@
+{
+ "backend": "ibm_kingston",
+ "pair": [
+  148,
+  149
+ ],
+ "gate": "cz",
+ "gate_error": 0.0017843149267225966,
+ "readout_error": [
+  0.00244140625,
+  0.005615234375
+ ],
+ "circuits": 8,
+ "shots": 4096,
+ "executions": 32768,
+ "est_qpu_s": 13.5,
+ "pending_jobs": 32,
+ "depths": [
+  8,
+  8,
+  8,
+  8,
+  1,
+  2,
+  2,
+  2
+ ],
+ "usage": {
+  "instance_id": "crn:v1:bluemix:public:quantum-computing:us-east:a/f40a18cdb3d347d1be72fb188b11d203:e717cd98-49bc-4df9-b8e2-c1327cc13910::",
+  "plan_id": "850b21a7-71de-4e53-9441-1abdd202f35d",
+  "usage_consumed_seconds": 12,
+  "usage_consumed_ru": 0.158781,
+  "usage_period": {
+   "start_time": "2026-11-20T18:28:52.972Z",
+   "end_time": "2026-12-18T18:28:52.972Z"
+  },
+  "usage_limit_seconds": 600,
+  "usage_limit_ru": 10,
+  "usage_limit_reached": false,
+  "usage_remaining_seconds": 588,
+  "usage_remaining_ru": 9.841219
+ }
+}

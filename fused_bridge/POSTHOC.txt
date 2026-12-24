@@ -1,0 +1,14 @@
+Looked at AFTERWARDS (not part of the locked rules). No circuit is run here.
+1. The locked script appended the octonion numbers UNSCALED (my error); build 3's lean was seen with them scaled
+   by 0.11 x confidence. This reruns the octonion test in the build-3 form.
+2. Synaptic fusion lifted the circuit by 13 points. It carries one number, the ramp = tanh(mean|w-med| / MAD).
+   Does that one number help the plain frequency numbers, with no circuit?
+
+right answers                                                   seed 2      seed 3     seed 11     seed 12     seed 13 fresh 1,000
+bar                                                                126         118         126         133         124         864
+bar + octonion numbers scaled 0.11 x conf (build-3 form)           131         124         130         133         129         910
+bar + ramp (1 number)                                              132         129         129         137         128         915
+bar + 0.3 x ramp                                                   128         123         126         135         125         870
+ramp alone                                                         133         133         137         123         132         870
+scramble                                                           125         122         133         129         129         888
+scramble of (input + synaptic fusion)                              136         135         136         135         138         919

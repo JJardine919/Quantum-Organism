@@ -1,0 +1,76 @@
+{
+ "shapes": {
+  "n_dev": 150,
+  "n_test": 150,
+  "RAW": [
+   43,
+   28
+  ],
+  "FREQ": [
+   92,
+   79
+  ],
+  "RAW+FREQ": [
+   66,
+   65
+  ],
+  "NONE": [
+   30,
+   25
+  ],
+  "AS_RECEIVED": [
+   36,
+   31
+  ],
+  "FIXED": [
+   36,
+   28
+  ],
+  "FIXED_NO_MATH": [
+   32,
+   29
+  ],
+  "SCRAMBLE": [
+   34,
+   36
+  ]
+ },
+ "service": {
+  "n_dev": 30,
+  "n_test": 30,
+  "RAW": [
+   14,
+   3
+  ],
+  "FREQ": [
+   19,
+   17
+  ],
+  "RAW+FREQ": [
+   18,
+   14
+  ],
+  "NONE": [
+   17,
+   12
+  ],
+  "AS_RECEIVED": [
+   15,
+   14
+  ],
+  "FIXED": [
+   15,
+   13
+  ],
+  "FIXED_NO_MATH": [
+   16,
+   10
+  ],
+  "SCRAMBLE": [
+   15,
+   17
+  ]
+ },
+ "verdict": "THE GAIN IS THE INPUT NUMBERS, NOT THE SOCKETS",
+ "math_core": "MATH CORE DOES NOT EARN"
+}

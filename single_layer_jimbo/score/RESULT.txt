@@ -1,0 +1,25 @@
+Single-layer Jimbo v2 scored test, 2026-12-23 (rules: score_jimbo.py, hash: LOCK.txt)
+
+JOB shapes (chance 20%)      dev                test
+  RAW             43/150 ( 28.7%)    28/150 ( 18.7%)
+  FREQ            92/150 ( 61.3%)    79/150 ( 52.7%)
+  RAW+FREQ        66/150 ( 44.0%)    65/150 ( 43.3%)
+  NONE            30/150 ( 20.0%)    25/150 ( 16.7%)
+  AS_RECEIVED     36/150 ( 24.0%)    31/150 ( 20.7%)
+  FIXED           36/150 ( 24.0%)    28/150 ( 18.7%)
+  FIXED_NO_MATH   32/150 ( 21.3%)    29/150 ( 19.3%)
+  SCRAMBLE        34/150 ( 22.7%)    36/150 ( 24.0%)
+
+JOB service (chance 50%)      dev                test
+  RAW             14/30 ( 46.7%)     3/30 ( 10.0%)
+  FREQ            19/30 ( 63.3%)    17/30 ( 56.7%)
+  RAW+FREQ        18/30 ( 60.0%)    14/30 ( 46.7%)
+  NONE            17/30 ( 56.7%)    12/30 ( 40.0%)
+  AS_RECEIVED     15/30 ( 50.0%)    14/30 ( 46.7%)
+  FIXED           15/30 ( 50.0%)    13/30 ( 43.3%)
+  FIXED_NO_MATH   16/30 ( 53.3%)    10/30 ( 33.3%)
+  SCRAMBLE        15/30 ( 50.0%)    17/30 ( 56.7%)
+
+VERDICT (shapes test): THE GAIN IS THE INPUT NUMBERS, NOT THE SOCKETS
+MATH CORE: MATH CORE DOES NOT EARN
+service: reported only (reused data, 30 windows)

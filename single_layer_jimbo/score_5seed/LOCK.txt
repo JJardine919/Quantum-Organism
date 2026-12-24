@@ -1,0 +1,5 @@
+ce5e1ca269cdcf9c2d4712b3c3efa81f7e2aa24b7b5bc54a6008b81265a1d7d9  score_5seed.py
+46f63ed1c7b312ae2d2773e144bf3e95201e2a1baf9ecc18847dbe04969cb390  ../single_layer_jimbo.py
+e68ae128398eba82d8e07ae7255ffcb598deaca16515c44ad329b9584f27d647  ../single_layer_jimbo_as_received.py
+56f8ccd844ae603ecd8e35900fb3128534928e499f580da9534f5c9662bbe436  ../score/score_jimbo.py
+locked 2026-12-23 15:02:19 before first run; no data generated yet

@@ -1,0 +1,376 @@
+{
+ "splits": {
+  "2": {
+   "n": 150,
+   "bar": 126,
+   "octonion appended, no circuit": 85,
+   "scramble, no circuit": 125,
+   "core, no entanglement": 110,
+   "plain bridge (no sockets, TE off)": 112,
+   "core = bridge + TE": 110,
+   "core + switches": 110,
+   "core + switches+marks": 110,
+   "core + loops": 109,
+   "core + photosynthesis": 110,
+   "core + octonion_shadow": 112,
+   "core + j3o_collapse": 106,
+   "core + genomic_mosaic": 111,
+   "core + carbon_fold": 106,
+   "core + synaptic_fusion": 127
+  },
+  "3": {
+   "n": 150,
+   "bar": 118,
+   "octonion appended, no circuit": 84,
+   "scramble, no circuit": 122,
+   "core, no entanglement": 112,
+   "plain bridge (no sockets, TE off)": 117,
+   "core = bridge + TE": 106,
+   "core + switches": 104,
+   "core + switches+marks": 104,
+   "core + loops": 103,
+   "core + photosynthesis": 103,
+   "core + octonion_shadow": 107,
+   "core + j3o_collapse": 101,
+   "core + genomic_mosaic": 103,
+   "core + carbon_fold": 101,
+   "core + synaptic_fusion": 125
+  },
+  "11": {
+   "n": 150,
+   "bar": 126,
+   "octonion appended, no circuit": 89,
+   "scramble, no circuit": 133,
+   "core, no entanglement": 111,
+   "plain bridge (no sockets, TE off)": 115,
+   "core = bridge + TE": 109,
+   "core + switches": 109,
+   "core + switches+marks": 109,
+   "core + loops": 109,
+   "core + photosynthesis": 111,
+   "core + octonion_shadow": 110,
+   "core + j3o_collapse": 107,
+   "core + genomic_mosaic": 106,
+   "core + carbon_fold": 105,
+   "core + synaptic_fusion": 129
+  },
+  "12": {
+   "n": 150,
+   "bar": 133,
+   "octonion appended, no circuit": 87,
+   "scramble, no circuit": 129,
+   "core, no entanglement": 111,
+   "plain bridge (no sockets, TE off)": 111,
+   "core = bridge + TE": 109,
+   "core + switches": 109,
+   "core + switches+marks": 109,
+   "core + loops": 109,
+   "core + photosynthesis": 109,
+   "core + octonion_shadow": 95,
+   "core + j3o_collapse": 104,
+   "core + genomic_mosaic": 109,
+   "core + carbon_fold": 111,
+   "core + synaptic_fusion": 128
+  },
+  "13": {
+   "n": 150,
+   "bar": 124,
+   "octonion appended, no circuit": 72,
+   "scramble, no circuit": 129,
+   "core, no entanglement": 110,
+   "plain bridge (no sockets, TE off)": 110,
+   "core = bridge + TE": 108,
+   "core + switches": 108,
+   "core + switches+marks": 108,
+   "core + loops": 108,
+   "core + photosynthesis": 106,
+   "core + octonion_shadow": 100,
+   "core + j3o_collapse": 101,
+   "core + genomic_mosaic": 104,
+   "core + carbon_fold": 107,
+   "core + synaptic_fusion": 132
+  }
+ },
+ "fresh_1000": {
+  "n": 1000,
+  "bar": 864,
+  "octonion appended, no circuit": 585
+ },
+ "microsoft": {
+  "n": 30,
+  "bar": 16,
+  "octonion appended, no circuit": 20,
+  "scramble, no circuit": 13,
+  "core, no entanglement": 19,
+  "plain bridge (no sockets, TE off)": 14,
+  "core = bridge + TE": 17,
+  "core + switches": 17,
+  "core + switches+marks": 17,
+  "core + loops": 17,
+  "core + photosynthesis": 17,
+  "core + octonion_shadow": 16,
+  "core + j3o_collapse": 16,
+  "core + genomic_mosaic": 17,
+  "core + carbon_fold": 16,
+  "core + synaptic_fusion": 20
+ },
+ "verdicts": {
+  "octonion appended, no circuit": {
+   "gain": [
+    -41.0,
+    -34.0,
+    -37.0,
+    -46.0,
+    -52.0
+   ],
+   "mean_points": -28.000000000000004,
+   "verdict": "WORSE"
+  },
+  "scramble, no circuit": {
+   "gain": [
+    -1.0,
+    4.0,
+    7.0,
+    -4.0,
+    5.0
+   ],
+   "mean_points": 1.4666666666666668,
+   "verdict": "MATCHES (gain changes sign: luck)"
+  },
+  "core, no entanglement": {
+   "gain": [
+    -16.0,
+    -6.0,
+    -15.0,
+    -22.0,
+    -14.0
+   ],
+   "mean_points": -9.733333333333333,
+   "verdict": "WORSE"
+  },
+  "plain bridge (no sockets, TE off)": {
+   "gain": [
+    -14.0,
+    -1.0,
+    -11.0,
+    -22.0,
+    -14.0
+   ],
+   "mean_points": -8.266666666666666,
+   "verdict": "WORSE"
+  },
+  "core = bridge + TE": {
+   "gain": [
+    -16.0,
+    -12.0,
+    -17.0,
+    -24.0,
+    -16.0
+   ],
+   "mean_points": -11.333333333333332,
+   "verdict": "WORSE"
+  },
+  "core + switches": {
+   "gain": [
+    -16.0,
+    -14.0,
+    -17.0,
+    -24.0,
+    -16.0
+   ],
+   "mean_points": -11.6,
+   "verdict": "WORSE",
+   "effect_vs_core": [
+    0.0,
+    -2.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "effect_points": -0.2666666666666667,
+   "kept": false,
+   "effect_note": "not kept"
+  },
+  "core + switches+marks": {
+   "gain": [
+    -16.0,
+    -14.0,
+    -17.0,
+    -24.0,
+    -16.0
+   ],
+   "mean_points": -11.6,
+   "verdict": "WORSE",
+   "effect_vs_core": [
+    0.0,
+    -2.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "effect_points": -0.2666666666666667,
+   "kept": false,
+   "effect_note": "not kept"
+  },
+  "core + loops": {
+   "gain": [
+    -17.0,
+    -15.0,
+    -17.0,
+    -24.0,
+    -16.0
+   ],
+   "mean_points": -11.866666666666667,
+   "verdict": "WORSE",
+   "effect_vs_core": [
+    -1.0,
+    -3.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "effect_points": -0.5333333333333334,
+   "kept": false,
+   "effect_note": "not kept"
+  },
+  "core + photosynthesis": {
+   "gain": [
+    -16.0,
+    -15.0,
+    -15.0,
+    -24.0,
+    -18.0
+   ],
+   "mean_points": -11.733333333333334,
+   "verdict": "WORSE",
+   "effect_vs_core": [
+    0.0,
+    -3.0,
+    2.0,
+    0.0,
+    -2.0
+   ],
+   "effect_points": -0.4,
+   "kept": false,
+   "effect_note": "luck (changes sign)"
+  },
+  "core + octonion_shadow": {
+   "gain": [
+    -14.0,
+    -11.0,
+    -16.0,
+    -38.0,
+    -24.0
+   ],
+   "mean_points": -13.733333333333334,
+   "verdict": "WORSE",
+   "effect_vs_core": [
+    2.0,
+    1.0,
+    1.0,
+    -14.0,
+    -8.0
+   ],
+   "effect_points": -2.4,
+   "kept": false,
+   "effect_note": "luck (changes sign)"
+  },
+  "core + j3o_collapse": {
+   "gain": [
+    -20.0,
+    -17.0,
+    -19.0,
+    -29.0,
+    -23.0
+   ],
+   "mean_points": -14.400000000000002,
+   "verdict": "WORSE",
+   "effect_vs_core": [
+    -4.0,
+    -5.0,
+    -2.0,
+    -5.0,
+    -7.0
+   ],
+   "effect_points": -3.0666666666666664,
+   "kept": false,
+   "effect_note": "not kept"
+  },
+  "core + genomic_mosaic": {
+   "gain": [
+    -15.0,
+    -15.0,
+    -20.0,
+    -24.0,
+    -20.0
+   ],
+   "mean_points": -12.533333333333333,
+   "verdict": "WORSE",
+   "effect_vs_core": [
+    1.0,
+    -3.0,
+    -3.0,
+    0.0,
+    -4.0
+   ],
+   "effect_points": -1.2,
+   "kept": false,
+   "effect_note": "luck (changes sign)"
+  },
+  "core + carbon_fold": {
+   "gain": [
+    -20.0,
+    -17.0,
+    -21.0,
+    -22.0,
+    -17.0
+   ],
+   "mean_points": -12.933333333333334,
+   "verdict": "WORSE",
+   "effect_vs_core": [
+    -4.0,
+    -5.0,
+    -4.0,
+    2.0,
+    -1.0
+   ],
+   "effect_points": -1.6,
+   "kept": false,
+   "effect_note": "luck (changes sign)"
+  },
+  "core + synaptic_fusion": {
+   "gain": [
+    1.0,
+    7.0,
+    3.0,
+    -5.0,
+    8.0
+   ],
+   "mean_points": 1.8666666666666665,
+   "verdict": "MATCHES (gain changes sign: luck)",
+   "effect_vs_core": [
+    17.0,
+    19.0,
+    20.0,
+    19.0,
+    24.0
+   ],
+   "effect_points": 13.200000000000001,
+   "kept": true,
+   "effect_note": "KEPT"
+  }
+ },
+ "octonion_lean": "NOT CONFIRMED",
+ "kept": [
+  "core + synaptic_fusion"
+ ],
+ "seconds": 327.9,
+ "info_check_v2": {
+  "bar": 0.89,
+  "scramble": 0.9066666666666666,
+  "core": 0.7566666666666667,
+  "no_entangle": 0.7966666666666666,
+  "plain_bridge": 0.7966666666666666,
+  "passed": false
+ }
+}

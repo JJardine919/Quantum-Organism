@@ -1,0 +1,403 @@
+{
+ "splits": {
+  "21": {
+   "bar": 113,
+   "bar + ramp (1 number)": 119,
+   "bar + octonion numbers (scaled)": 121,
+   "bar + ramp + octonion numbers": 128,
+   "scramble, no circuit": 120,
+   "master circuit, no entanglement": 115,
+   "master circuit (spec wiring)": 118,
+   "master + neural_mosaic": 118,
+   "master + genomic_shock": 125,
+   "master + steroid_bridge": 115,
+   "master + octonion_shadow": 129,
+   "master + j3o_collapse": 123,
+   "master + genomic_mosaic": 116,
+   "master + carbon_fold": 117,
+   "master + synaptic_fusion": 133,
+   "everything on": 132
+  },
+  "22": {
+   "bar": 124,
+   "bar + ramp (1 number)": 129,
+   "bar + octonion numbers (scaled)": 130,
+   "bar + ramp + octonion numbers": 134,
+   "scramble, no circuit": 129,
+   "master circuit, no entanglement": 126,
+   "master circuit (spec wiring)": 125,
+   "master + neural_mosaic": 125,
+   "master + genomic_shock": 124,
+   "master + steroid_bridge": 126,
+   "master + octonion_shadow": 128,
+   "master + j3o_collapse": 115,
+   "master + genomic_mosaic": 124,
+   "master + carbon_fold": 124,
+   "master + synaptic_fusion": 138,
+   "everything on": 129
+  },
+  "23": {
+   "bar": 128,
+   "bar + ramp (1 number)": 128,
+   "bar + octonion numbers (scaled)": 133,
+   "bar + ramp + octonion numbers": 136,
+   "scramble, no circuit": 131,
+   "master circuit, no entanglement": 132,
+   "master circuit (spec wiring)": 131,
+   "master + neural_mosaic": 131,
+   "master + genomic_shock": 132,
+   "master + steroid_bridge": 131,
+   "master + octonion_shadow": 136,
+   "master + j3o_collapse": 120,
+   "master + genomic_mosaic": 131,
+   "master + carbon_fold": 132,
+   "master + synaptic_fusion": 136,
+   "everything on": 129
+  },
+  "24": {
+   "bar": 122,
+   "bar + ramp (1 number)": 127,
+   "bar + octonion numbers (scaled)": 130,
+   "bar + ramp + octonion numbers": 133,
+   "scramble, no circuit": 129,
+   "master circuit, no entanglement": 125,
+   "master circuit (spec wiring)": 126,
+   "master + neural_mosaic": 126,
+   "master + genomic_shock": 132,
+   "master + steroid_bridge": 126,
+   "master + octonion_shadow": 131,
+   "master + j3o_collapse": 121,
+   "master + genomic_mosaic": 126,
+   "master + carbon_fold": 125,
+   "master + synaptic_fusion": 135,
+   "everything on": 123
+  },
+  "25": {
+   "bar": 124,
+   "bar + ramp (1 number)": 128,
+   "bar + octonion numbers (scaled)": 132,
+   "bar + ramp + octonion numbers": 133,
+   "scramble, no circuit": 133,
+   "master circuit, no entanglement": 128,
+   "master circuit (spec wiring)": 129,
+   "master + neural_mosaic": 128,
+   "master + genomic_shock": 128,
+   "master + steroid_bridge": 128,
+   "master + octonion_shadow": 131,
+   "master + j3o_collapse": 123,
+   "master + genomic_mosaic": 122,
+   "master + carbon_fold": 130,
+   "master + synaptic_fusion": 136,
+   "everything on": 129
+  }
+ },
+ "consensus": {
+  "21": {
+   "answered": 150,
+   "abstained": 0
+  },
+  "22": {
+   "answered": 150,
+   "abstained": 0
+  },
+  "23": {
+   "answered": 150,
+   "abstained": 0
+  },
+  "24": {
+   "answered": 150,
+   "abstained": 0
+  },
+  "25": {
+   "answered": 150,
+   "abstained": 0
+  }
+ },
+ "fresh_1000": {
+  "bar": 873,
+  "bar + ramp (1 number)": 900,
+  "bar + octonion numbers (scaled)": 926,
+  "bar + ramp + octonion numbers": 939
+ },
+ "microsoft": {
+  "bar": 16,
+  "bar + ramp (1 number)": 16,
+  "bar + octonion numbers (scaled)": 18,
+  "bar + ramp + octonion numbers": 18,
+  "scramble, no circuit": 13,
+  "master circuit, no entanglement": 18,
+  "master circuit (spec wiring)": 17,
+  "master + neural_mosaic": 17,
+  "master + genomic_shock": 18,
+  "master + steroid_bridge": 18,
+  "master + octonion_shadow": 16,
+  "master + j3o_collapse": 14,
+  "master + genomic_mosaic": 17,
+  "master + carbon_fold": 16,
+  "master + synaptic_fusion": 19,
+  "everything on": 14
+ },
+ "microsoft_consensus": {
+  "answered": 30,
+  "abstained": 0
+ },
+ "verdicts": {
+  "bar + ramp (1 number)": {
+   "gain": [
+    6.0,
+    5.0,
+    0.0,
+    5.0,
+    4.0
+   ],
+   "mean_points": 2.666666666666667,
+   "verdict": "NOT CONFIRMED (fresh 1,000: 873 -> 900, +27)"
+  },
+  "bar + octonion numbers (scaled)": {
+   "gain": [
+    8.0,
+    6.0,
+    5.0,
+    8.0,
+    8.0
+   ],
+   "mean_points": 4.666666666666667,
+   "verdict": "REAL (fresh 1,000: 873 -> 926, +53)"
+  },
+  "bar + ramp + octonion numbers": {
+   "gain": [
+    15.0,
+    10.0,
+    8.0,
+    11.0,
+    9.0
+   ],
+   "mean_points": 7.066666666666667,
+   "verdict": "REAL (fresh 1,000: 873 -> 939, +66)"
+  },
+  "scramble, no circuit": {
+   "gain": [
+    7.0,
+    5.0,
+    3.0,
+    7.0,
+    9.0
+   ],
+   "mean_points": 4.133333333333333,
+   "verdict": "MATCHES"
+  },
+  "master circuit, no entanglement": {
+   "gain": [
+    2.0,
+    2.0,
+    4.0,
+    3.0,
+    4.0
+   ],
+   "mean_points": 2.0,
+   "verdict": "MATCHES"
+  },
+  "master circuit (spec wiring)": {
+   "gain": [
+    5.0,
+    1.0,
+    3.0,
+    4.0,
+    5.0
+   ],
+   "mean_points": 2.4,
+   "verdict": "MATCHES"
+  },
+  "master + neural_mosaic": {
+   "gain": [
+    5.0,
+    1.0,
+    3.0,
+    4.0,
+    4.0
+   ],
+   "mean_points": 2.2666666666666666,
+   "verdict": "MATCHES",
+   "effect": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "effect_points": -0.13333333333333336,
+   "kept": false,
+   "note": "not kept"
+  },
+  "master + genomic_shock": {
+   "gain": [
+    12.0,
+    0.0,
+    4.0,
+    10.0,
+    4.0
+   ],
+   "mean_points": 4.0,
+   "verdict": "MATCHES",
+   "effect": [
+    7.0,
+    -1.0,
+    1.0,
+    6.0,
+    -1.0
+   ],
+   "effect_points": 1.6,
+   "kept": false,
+   "note": "luck (changes sign)"
+  },
+  "master + steroid_bridge": {
+   "gain": [
+    2.0,
+    2.0,
+    3.0,
+    4.0,
+    4.0
+   ],
+   "mean_points": 2.0,
+   "verdict": "MATCHES",
+   "effect": [
+    -3.0,
+    1.0,
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "effect_points": -0.4,
+   "kept": false,
+   "note": "luck (changes sign)"
+  },
+  "master + octonion_shadow": {
+   "gain": [
+    16.0,
+    4.0,
+    8.0,
+    9.0,
+    7.0
+   ],
+   "mean_points": 5.866666666666667,
+   "verdict": "beats the bar but not both controls",
+   "effect": [
+    11.0,
+    3.0,
+    5.0,
+    5.0,
+    2.0
+   ],
+   "effect_points": 3.4666666666666663,
+   "kept": true,
+   "note": "KEPT"
+  },
+  "master + j3o_collapse": {
+   "gain": [
+    10.0,
+    -9.0,
+    -8.0,
+    -1.0,
+    -1.0
+   ],
+   "mean_points": -1.2,
+   "verdict": "MATCHES (gain changes sign: luck)",
+   "effect": [
+    5.0,
+    -10.0,
+    -11.0,
+    -5.0,
+    -6.0
+   ],
+   "effect_points": -3.6000000000000005,
+   "kept": false,
+   "note": "luck (changes sign)"
+  },
+  "master + genomic_mosaic": {
+   "gain": [
+    3.0,
+    0.0,
+    3.0,
+    4.0,
+    -2.0
+   ],
+   "mean_points": 1.0666666666666669,
+   "verdict": "MATCHES (gain changes sign: luck)",
+   "effect": [
+    -2.0,
+    -1.0,
+    0.0,
+    0.0,
+    -7.0
+   ],
+   "effect_points": -1.3333333333333335,
+   "kept": false,
+   "note": "not kept"
+  },
+  "master + carbon_fold": {
+   "gain": [
+    4.0,
+    0.0,
+    4.0,
+    3.0,
+    6.0
+   ],
+   "mean_points": 2.2666666666666666,
+   "verdict": "MATCHES",
+   "effect": [
+    -1.0,
+    -1.0,
+    1.0,
+    -1.0,
+    1.0
+   ],
+   "effect_points": -0.13333333333333336,
+   "kept": false,
+   "note": "luck (changes sign)"
+  },
+  "master + synaptic_fusion": {
+   "gain": [
+    20.0,
+    14.0,
+    8.0,
+    13.0,
+    12.0
+   ],
+   "mean_points": 8.933333333333334,
+   "verdict": "beats the bar but not both controls",
+   "effect": [
+    15.0,
+    13.0,
+    5.0,
+    9.0,
+    7.0
+   ],
+   "effect_points": 6.533333333333334,
+   "kept": true,
+   "note": "KEPT"
+  },
+  "everything on": {
+   "gain": [
+    19.0,
+    5.0,
+    1.0,
+    1.0,
+    5.0
+   ],
+   "mean_points": 4.133333333333333,
+   "verdict": "MATCHES"
+  }
+ },
+ "kept": [
+  "master + octonion_shadow",
+  "master + synaptic_fusion"
+ ],
+ "info_check_v2": {
+  "bar": 0.89,
+  "scramble": 0.9166666666666666,
+  "master": 0.9,
+  "no_entangle": 0.9033333333333333,
+  "passed": true
+ },
+ "seconds": 141.7
+}

@@ -1,0 +1,7 @@
+grid best on practice A: 0.773  scaling identity, alpha 1.0, a 0.196, beta 0.785   (worst 0.567)
+evolution strategy: 4/60 accepted; practice A 0.773 -> 0.773; B1 0.747 -> 0.747
+alpha=[1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0]
+beta=[1.57, 0.79, 0.79, 0.79, 0.79, 0.79, 0.79, 0.79, 0.79]
+a=[0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2, 0.2]
+K={'octonion_shadow': 0.11, 'j3o_collapse': 0.11, 'genomic_mosaic': 0.11, 'carbon_fold': 0.11, 'synaptic_fusion': 0.3, 'communication': 1.0, 'photosynthesis': 1.0, 'switches': 0.1, 'marks': 1.0, 'loops': 0.1, 'bridge_te': 1.0} scramble_scale=2.0
+INFORMATION CHECK v2 (practice B, 300 windows, scored job): bar 0.890  scramble 0.907  core (bridge + TE) 0.790  no-entanglement 0.773  plain bridge 0.810  -> FAIL (rule: core within 5 points of bar and of scramble)   [681.8 s]

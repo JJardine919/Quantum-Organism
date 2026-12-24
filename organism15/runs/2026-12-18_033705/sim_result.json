@@ -1,0 +1,11 @@
+{
+ "shots": 4096,
+ "score": {
+  "pearson_r": 0.9998758503029975,
+  "signal_kept": 0.9987183694619249,
+  "mae": 0.008201006274275786,
+  "sign_agreement_strong": 1.0,
+  "n_strong": 31,
+  "p_value_vs_shuffled": 9.999000099990002e-05
+ }
+}

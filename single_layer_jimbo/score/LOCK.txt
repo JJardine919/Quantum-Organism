@@ -1,0 +1,4 @@
+56f8ccd844ae603ecd8e35900fb3128534928e499f580da9534f5c9662bbe436  score/score_jimbo.py
+7710a3c74d111aabf59b81443f233ae3d505096ccc411413a8ede076441ba57d  single_layer_jimbo.py
+e68ae128398eba82d8e07ae7255ffcb598deaca16515c44ad329b9584f27d647  single_layer_jimbo_as_received.py
+locked 2026-12-23 13:51:18 before first run

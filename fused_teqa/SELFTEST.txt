@@ -1,0 +1,55 @@
+Fused perception layer build 6 SCAFFOLD self-test (TEQA v3.0 TE circuit: 7 neurons x 33 qubits, + 16-qubit bridge register; simulated classically, exactly; no quantum advantage; coefficients: TUNED on practice, frozen)
+ bridge register: wiring read in place
+ mosaic (seed 27027): n0 HERV_Synapse invert; n0 pogo rewire->Penelope; n0 Alu enhance; n0 TRIM28_Silencer rewire->SINE; n0 Mavericks_Polinton enhance; n1 Alu disrupt; n1 VIPER_Ngaro rewire->BEL_Pao; n2 P_element rewire->piggyBac; n2 piwiRNA_Neural disrupt; n2 Ty3_gypsy rewire->CACTA; n2 SINE enhance; n2 Transib disrupt; n3 Mavericks_Polinton disrupt; n3 Alu_Exonization enhance; n3 Alu invert; n3 Helitron rewire->Mariner_Tc1; n3 Crypton rewire->Ty1_copia; n4 LINE rewire->Transib; n4 piwiRNA_Neural invert; n4 Mavericks_Polinton rewire->L1_Somatic; n4 L1_Somatic rewire->Arc_Capsid; n5 Crypton disrupt; n5 CACTA rewire->VIPER_Ngaro; n5 piggyBac invert; n5 Helitron enhance; n6 Penelope invert; n6 Alu_Exonization disrupt; n6 PIF_Harbinger enhance; n6 piwiRNA_Neural disrupt
+ largest entangled block per neuron: [12, 11, 12, 11, 13, 11, 11] qubits
+ structured window 2, ONE pass:
+  gate: score=0.9863 vs dial 0.35 -> RUN;  stress=0.986 -> normal
+    socket neural_mosaic              gain=1.00 |change to the circuit angles|=3.6775   
+    socket genomic_shock              gain=1.00 |change to the circuit angles|=5.0377   
+    socket steroid_bridge             gain=1.00 |change to the circuit angles|=15.9571   
+    socket octonion_shadow            gain=1.00 |change to the circuit angles|=1.6731   
+    socket j3o_collapse               gain=1.00 |change to the circuit angles|=4.2225   
+    socket genomic_mosaic             gain=1.00 |change to the circuit angles|=0.4505   
+    socket carbon_fold                gain=1.00 |change to the circuit angles|=0.0000   fewer than 2 past windows: contributes 0
+    socket synaptic_fusion            gain=1.00 |change to the circuit angles|=6.0724   
+    socket communication              gain=1.00 |change to the circuit angles|=2.5162   
+    socket v2_related_te_cnots        gain=1.00 |change to the circuit angles|=0.0000   MISSING: the v2.0 CNOTs between related TEs among q0-24 are not listed in the spec
+    socket te_domestication           gain=1.00 |change to the circuit angles|=0.0000   MISSING: spec 3.4 / G10: needs a trade history; none here
+    socket cross_instrument_invasion  gain=1.00 |change to the circuit angles|=0.0000   MISSING: spec 3.5 / 6 / G9: needs several instruments; one stream here
+    socket stdp_learning              gain=1.00 |change to the circuit angles|=0.0000   MISSING: spec 3.6: needs trade outcomes; none here
+    socket volume_shock               gain=1.00 |change to the circuit angles|=0.0000   MISSING: spec 3.3 metric 4: the window has no volume
+    socket testosterone_bridge        gain=1.00 |change to the circuit angles|=0.0000   MISSING: second bridge: code is held (steroid_bridges.py) but it reads 7 neuron vote margins this layer does not have
+    socket doi_gates                  gain=1.00 |change to the circuit angles|=0.0000   MISSING: 22 restricted Zenodo records are metadata-only; code not held
+    socket voodoo_voice_restricted    gain=1.00 |change to the circuit angles|=0.0000   MISSING: record 24453911 restricted; Voodoo voice code not held
+    socket restricted_bigj_teqa_code  gain=1.00 |change to the circuit angles|=0.0000   MISSING: Big J / TEQA restricted sources; not used or copied here
+  ONE fused sum: 374 angles in [-0.907, 2.612] rad; 7 neuron registers + bridge register evolved once; readout 719 numbers |R|=15.2664
+  decision: neuron votes long=7 short=0 consensus=1.00 (needs 0.70) margin=1.00 bar=0.00 (coverage dial 0.85) -> ANSWER
+noise: 0 run / 10 skipped of 10; answered 0, abstained 0; errors 0; mean 0.02 ms/window, max 0.05 ms
+shuffled: 0 run / 10 skipped of 10; answered 0, abstained 0; errors 0; mean 0.01 ms/window, max 0.02 ms
+structured: 10 run / 0 skipped of 10; answered 10, abstained 0; errors 0; mean 66.23 ms/window, max 178.20 ms
+slots (SIMULATED, 2,560 spins, seed 4242): 0 run / 10 skipped of 10; answered 0, abstained 0; errors 0; mean 0.02 ms/window, max 0.05 ms
+repeat: identical=True last digest=8bfaa1f59689c0fa
+text enters the fused pass: readout change with vs without text = 0.4765; between two different texts = 0.1974
+socket                       verdict       dial change restores  |cos| with state
+neural_mosaic                ATTACHED         2.25e-01     True             0.094
+genomic_shock                ATTACHED         3.62e-01     True             0.547
+steroid_bridge               ATTACHED         2.88e-01     True             0.000
+octonion_shadow              ATTACHED         1.26e-01     True             0.239
+j3o_collapse                 ATTACHED         3.19e-01     True             0.086
+genomic_mosaic               ATTACHED         3.16e-02     True             0.030
+carbon_fold                  ATTACHED         1.39e-01     True             0.048
+synaptic_fusion              ATTACHED         4.85e-01     True             0.341
+communication                ATTACHED         4.02e-01     True             0.000
+v2_related_te_cnots          missing (0)      0.00e+00     True               nan
+te_domestication             missing (0)      0.00e+00     True               nan
+cross_instrument_invasion    missing (0)      0.00e+00     True               nan
+stdp_learning                missing (0)      0.00e+00     True               nan
+volume_shock                 missing (0)      0.00e+00     True               nan
+testosterone_bridge          missing (0)      0.00e+00     True               nan
+doi_gates                    missing (0)      0.00e+00     True               nan
+voodoo_voice_restricted      missing (0)      0.00e+00     True               nan
+restricted_bigj_teqa_code    missing (0)      0.00e+00     True               nan
+text-only: {"digest": "4f129db4f6e13702", "question_type": "mixed", "question_confidence": 0.0, "caveat": "shape not meaning; no LLM; the readout is 719 numbers, not an answer"}
+  clean stop: run=10 skip=0 skip_fraction=0.0000 answered=10 abstained=0. One layer, no layer 2.
+SELF-TEST PASS: noise/shuffled skipped, structured ran, no errors, repeat identical, text changes the readout, every live socket passes dial + direction
+What this does not prove: organismhood, meaning, savings, carbon credit, quantum advantage, any edge on slots or markets, or that the readout is useful (see the scored test). Missing sockets contributed 0.

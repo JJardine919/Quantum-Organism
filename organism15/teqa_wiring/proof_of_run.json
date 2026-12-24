@@ -1,0 +1,17 @@
+{
+  "classical_signal_dir": "positive",
+  "classical_decision": 1.0,
+  "classical_neurons_agree": 3,
+  "classical_active_tes": 26,
+  "quantum_signal_dir": "positive",
+  "quantum_consensus": 0.5714285714285714,
+  "quantum_gated": 0,
+  "quantum_pos_neg": [
+    4,
+    2
+  ],
+  "agree": true,
+  "trace": 0.3419358648852476,
+  "norm": 11.904234540509252,
+  "grav": 11.959861143165323
+}

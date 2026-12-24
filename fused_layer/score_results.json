@@ -1,0 +1,130 @@
+{
+ "jobs": {
+  "shapes": {
+   "n_dev": 150,
+   "n_test": 150,
+   "chance": 20.0,
+   "RAW61": [
+    66,
+    64
+   ],
+   "RAW27": [
+    41,
+    51
+   ],
+   "CIRCUIT": [
+    91,
+    81
+   ],
+   "ALL": [
+    86,
+    78
+   ],
+   "ONE": {
+    "octonion_shadow": [
+     85,
+     78
+    ],
+    "j3o_collapse": [
+     86,
+     77
+    ],
+    "te_chain": [
+     83,
+     80
+    ],
+    "genomic_mosaic": [
+     89,
+     80
+    ],
+    "carbon_fold": [
+     91,
+     87
+    ],
+    "synaptic_fusion": [
+     93,
+     86
+    ],
+    "photosynthesis": [
+     89,
+     81
+    ]
+   },
+   "GREEDY": {
+    "chosen": [
+     "synaptic_fusion"
+    ],
+    "path": [
+     [
+      "synaptic_fusion",
+      2
+     ]
+    ],
+    "dev": 93,
+    "test": 86
+   },
+   "verdict": "LAYER HELPS"
+  },
+  "service": {
+   "n_dev": 30,
+   "n_test": 30,
+   "chance": 50.0,
+   "RAW61": [
+    15,
+    2
+   ],
+   "RAW27": [
+    14,
+    3
+   ],
+   "CIRCUIT": [
+    16,
+    5
+   ],
+   "ALL": [
+    17,
+    2
+   ],
+   "ONE": {
+    "octonion_shadow": [
+     15,
+     5
+    ],
+    "j3o_collapse": [
+     15,
+     6
+    ],
+    "te_chain": [
+     14,
+     5
+    ],
+    "genomic_mosaic": [
+     15,
+     6
+    ],
+    "carbon_fold": [
+     15,
+     2
+    ],
+    "synaptic_fusion": [
+     16,
+     6
+    ],
+    "photosynthesis": [
+     15,
+     6
+    ]
+   },
+   "GREEDY": {
+    "chosen": [],
+    "path": [],
+    "dev": 16,
+    "test": 5
+   },
+   "verdict": "NO SIGNAL"
+  }
+ },
+ "kept": [
+  "synaptic_fusion"
+ ]
+}

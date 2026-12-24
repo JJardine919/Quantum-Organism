@@ -1,0 +1,21 @@
+  seed 0 done
+  seed 1 done
+  seed 2 done
+  seed 3 done
+  seed 4 done
+  seed 5 done
+  seed 6 done
+  seed 7 done
+  seed 8 done
+  seed 9 done
+
+metric                      fused  pipeline  fused better on
+at goal                     0.823     0.825  2/10 seeds (1 ties)
+CO2 rise ppm/yr             1.207     1.242  8/10 seeds
+recognition                 0.808     0.831  0/10 seeds
+flourishing                 0.866     0.805  7/10 seeds
+trust                       0.550     0.484  6/10 seeds (2 ties)
+found person's goal         0.700     0.700  2/10 seeds (6 ties)
+first fixed-point tick     19.200    13.800  3/10 seeds
+
+Toy sizes, seeded inputs. An edge counts only if it holds seed after seed.

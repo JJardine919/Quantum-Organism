@@ -1,0 +1,19 @@
+Test A: edge, no faults, 60 ticks, seeds 0-9
+
+metric                         joint    lagged  joint better on
+at goal                        0.767     0.837  1/10 (4 ties)
+CO2 rise ppm/yr                1.257     1.251  4/10
+recognition                    0.821     0.821  5/10
+flourishing                    0.871     0.873  5/10
+trust                          0.567     0.577  4/10 (1 ties)
+found person's goal            0.700     1.000  0/10 (7 ties)
+first fixed-point tick        18.500    16.900  2/10 (3 ties)
+
+metric                         joint     fused  joint better on
+at goal                        0.767     0.803  2/10 (1 ties)
+CO2 rise ppm/yr                1.257     1.260  5/10
+recognition                    0.821     0.822  5/10
+flourishing                    0.871     0.859  7/10
+trust                          0.567     0.529  6/10 (2 ties)
+found person's goal            0.700     0.800  1/10 (7 ties)
+first fixed-point tick        18.500    16.600  3/10

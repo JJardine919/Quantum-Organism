@@ -1,0 +1,49 @@
+Scored test of the single layer, 2026-12-23 (rules in score_single.py, hash in LOCK.txt)
+
+JOB shapes: chance 20%      dev              test
+  raw input, no layer     41/150 ( 27.3%)    51/150 ( 34.0%)
+  carry only, no sockets  31/150 ( 20.7%)    49/150 ( 32.7%)
+  no carry, no sockets    41/150 ( 27.3%)    51/150 ( 34.0%)
+  all sockets on          33/150 ( 22.0%)    48/150 ( 32.0%)
+  one socket on at a time:
+    octonion_shadow       34/150 ( 22.7%)    47/150 ( 31.3%)
+    frame                 31/150 ( 20.7%)    48/150 ( 32.0%)
+    j3o_collapse          31/150 ( 20.7%)    48/150 ( 32.0%)
+    te_chain              31/150 ( 20.7%)    50/150 ( 33.3%)
+    genomic_mosaic        31/150 ( 20.7%)    52/150 ( 34.7%)
+    synaptic_fusion       31/150 ( 20.7%)    47/150 ( 31.3%)
+    pauli_pg52            31/150 ( 20.7%)    46/150 ( 30.7%)
+    carbon_fold           31/150 ( 20.7%)    49/150 ( 32.7%)
+    abstain_gate          31/150 ( 20.7%)    47/150 ( 31.3%)
+    communication         31/150 ( 20.7%)    49/150 ( 32.7%)
+    clean_stop            31/150 ( 20.7%)    48/150 ( 32.0%)
+    photosynthesis        30/150 ( 20.0%)    47/150 ( 31.3%)
+    quantum_form          30/150 ( 20.0%)    47/150 ( 31.3%)
+  greedy (carry 0.0): +carbon_fold (+2)
+  greedy result           43/150 ( 28.7%)    51/150 ( 34.0%)
+  VERDICT: NO DIFFERENCE
+
+JOB service: chance 50%      dev              test
+  raw input, no layer     14/30 ( 46.7%)     3/30 ( 10.0%)
+  carry only, no sockets  17/30 ( 56.7%)    12/30 ( 40.0%)
+  no carry, no sockets    14/30 ( 46.7%)     3/30 ( 10.0%)
+  all sockets on          16/30 ( 53.3%)    14/30 ( 46.7%)
+  one socket on at a time:
+    frame                 17/30 ( 56.7%)    13/30 ( 43.3%)
+    j3o_collapse          17/30 ( 56.7%)    13/30 ( 43.3%)
+    genomic_mosaic        17/30 ( 56.7%)    13/30 ( 43.3%)
+    synaptic_fusion       17/30 ( 56.7%)    12/30 ( 40.0%)
+    pauli_pg52            17/30 ( 56.7%)    12/30 ( 40.0%)
+    carbon_fold           17/30 ( 56.7%)    12/30 ( 40.0%)
+    abstain_gate          17/30 ( 56.7%)    12/30 ( 40.0%)
+    communication         17/30 ( 56.7%)    12/30 ( 40.0%)
+    quantum_form          17/30 ( 56.7%)    13/30 ( 43.3%)
+    clean_stop            17/30 ( 56.7%)    12/30 ( 40.0%)
+    octonion_shadow       16/30 ( 53.3%)    13/30 ( 43.3%)
+    te_chain              16/30 ( 53.3%)    13/30 ( 43.3%)
+    photosynthesis        16/30 ( 53.3%)    13/30 ( 43.3%)
+  greedy (carry 0.5): no socket raised the dev score by 2 windows
+  greedy result           17/30 ( 56.7%)    12/30 ( 40.0%)
+  VERDICT: LAYER HELPS
+
+Sockets that earned a place on at least one job: carbon_fold

@@ -1,0 +1,178 @@
+{
+ "jobs": {
+  "shapes": {
+   "n_dev": 150,
+   "n_test": 150,
+   "RAW": [
+    41,
+    51
+   ],
+   "CARRY": [
+    31,
+    49
+   ],
+   "NO_CARRY": [
+    41,
+    51
+   ],
+   "ALL": [
+    33,
+    48
+   ],
+   "ONE": {
+    "frame": [
+     31,
+     48
+    ],
+    "octonion_shadow": [
+     34,
+     47
+    ],
+    "j3o_collapse": [
+     31,
+     48
+    ],
+    "te_chain": [
+     31,
+     50
+    ],
+    "genomic_mosaic": [
+     31,
+     52
+    ],
+    "synaptic_fusion": [
+     31,
+     47
+    ],
+    "photosynthesis": [
+     30,
+     47
+    ],
+    "pauli_pg52": [
+     31,
+     46
+    ],
+    "carbon_fold": [
+     31,
+     49
+    ],
+    "abstain_gate": [
+     31,
+     47
+    ],
+    "communication": [
+     31,
+     49
+    ],
+    "quantum_form": [
+     30,
+     47
+    ],
+    "clean_stop": [
+     31,
+     48
+    ]
+   },
+   "GREEDY": {
+    "lam": 0.0,
+    "chosen": [
+     "carbon_fold"
+    ],
+    "path": [
+     [
+      "carbon_fold",
+      2
+     ]
+    ],
+    "dev": 43,
+    "test": 51
+   },
+   "verdict": "NO DIFFERENCE"
+  },
+  "service": {
+   "n_dev": 30,
+   "n_test": 30,
+   "RAW": [
+    14,
+    3
+   ],
+   "CARRY": [
+    17,
+    12
+   ],
+   "NO_CARRY": [
+    14,
+    3
+   ],
+   "ALL": [
+    16,
+    14
+   ],
+   "ONE": {
+    "frame": [
+     17,
+     13
+    ],
+    "octonion_shadow": [
+     16,
+     13
+    ],
+    "j3o_collapse": [
+     17,
+     13
+    ],
+    "te_chain": [
+     16,
+     13
+    ],
+    "genomic_mosaic": [
+     17,
+     13
+    ],
+    "synaptic_fusion": [
+     17,
+     12
+    ],
+    "photosynthesis": [
+     16,
+     13
+    ],
+    "pauli_pg52": [
+     17,
+     12
+    ],
+    "carbon_fold": [
+     17,
+     12
+    ],
+    "abstain_gate": [
+     17,
+     12
+    ],
+    "communication": [
+     17,
+     12
+    ],
+    "quantum_form": [
+     17,
+     13
+    ],
+    "clean_stop": [
+     17,
+     12
+    ]
+   },
+   "GREEDY": {
+    "lam": 0.5,
+    "chosen": [],
+    "path": [],
+    "dev": 17,
+    "test": 12
+   },
+   "verdict": "LAYER HELPS"
+  }
+ },
+ "kept": [
+  "carbon_fold"
+ ]
+}

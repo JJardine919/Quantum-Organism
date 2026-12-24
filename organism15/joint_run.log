@@ -1,0 +1,114 @@
+done ('faults', 0, 'joint')
+done ('faults', 2, 'joint')
+done ('faults', 5, 'joint')
+done ('faults', 4, 'joint')
+done ('faults', 3, 'joint')
+done ('faults', 1, 'joint')
+done ('edge', 0, 'joint')
+done ('edge', 1, 'joint')
+done ('edge', 2, 'joint')
+done ('edge', 3, 'joint')
+done ('faults', 7, 'joint')
+done ('faults', 8, 'joint')
+done ('edge', 4, 'joint')
+done ('edge', 5, 'joint')
+done ('faults', 6, 'joint')
+done ('faults', 9, 'joint')
+done ('faults', 0, 'lagged')
+done ('edge', 6, 'joint')
+done ('edge', 7, 'joint')
+done ('faults', 0, 'fused')
+done ('edge', 8, 'joint')
+done ('edge', 9, 'joint')
+done ('faults', 1, 'lagged')
+done ('faults', 1, 'fused')
+done ('faults', 2, 'lagged')
+done ('faults', 2, 'fused')
+done ('faults', 3, 'lagged')
+done ('faults', 4, 'lagged')
+done ('faults', 4, 'fused')
+done ('faults', 3, 'fused')
+done ('faults', 5, 'lagged')
+done ('faults', 5, 'fused')
+done ('faults', 6, 'lagged')
+done ('faults', 7, 'fused')
+done ('faults', 6, 'fused')
+done ('faults', 7, 'lagged')
+done ('faults', 8, 'lagged')
+done ('edge', 0, 'lagged')
+done ('edge', 0, 'fused')
+done ('faults', 8, 'fused')
+done ('edge', 1, 'lagged')
+done ('faults', 9, 'lagged')
+done ('edge', 1, 'fused')
+done ('edge', 2, 'lagged')
+done ('edge', 2, 'fused')
+done ('faults', 9, 'fused')
+done ('edge', 3, 'lagged')
+done ('edge', 4, 'lagged')
+done ('edge', 3, 'fused')
+done ('edge', 4, 'fused')
+done ('edge', 5, 'lagged')
+done ('edge', 6, 'lagged')
+done ('edge', 5, 'fused')
+done ('edge', 7, 'lagged')
+done ('edge', 6, 'fused')
+done ('edge', 7, 'fused')
+done ('edge', 8, 'lagged')
+done ('edge', 8, 'fused')
+done ('edge', 9, 'lagged')
+done ('edge', 9, 'fused')
+Test A: edge, no faults, 60 ticks, seeds 0-9
+
+metric                         joint    lagged  joint better on
+at goal                        0.767     0.837  1/10 (4 ties)
+CO2 rise ppm/yr                1.257     1.251  4/10
+recognition                    0.821     0.821  5/10
+flourishing                    0.871     0.873  5/10
+trust                          0.567     0.577  4/10 (1 ties)
+found person's goal            0.700     1.000  0/10 (7 ties)
+first fixed-point tick        18.500    16.900  2/10 (3 ties)
+
+metric                         joint     fused  joint better on
+at goal                        0.767     0.803  2/10 (1 ties)
+CO2 rise ppm/yr                1.257     1.260  5/10
+recognition                    0.821     0.822  5/10
+flourishing                    0.871     0.859  7/10
+trust                          0.567     0.529  6/10 (2 ties)
+found person's goal            0.700     0.800  1/10 (7 ties)
+first fixed-point tick        18.500    16.600  3/10
+
+Test B: faults, burst ticks 15-17, amp 0.8, 40 ticks, seeds 0-9
+
+== wide ==
+metric                         joint    lagged  joint better on
+recovery ticks                22.000    22.000  0/10 (10 ties)
+gate-failure ticks             0.000     0.000  0/10 (10 ties)
+flourishing loss              -0.010     0.007  5/10
+metric                         joint     fused  joint better on
+recovery ticks                22.000    22.000  0/10 (10 ties)
+gate-failure ticks             0.000     0.000  0/10 (10 ties)
+flourishing loss              -0.010     0.005  5/10
+
+== local ==
+metric                         joint    lagged  joint better on
+recovery ticks                22.000    21.700  0/10 (9 ties)
+gate-failure ticks             0.000     0.000  0/10 (10 ties)
+flourishing loss              -0.018    -0.004  8/10
+metric                         joint     fused  joint better on
+recovery ticks                22.000    22.000  0/10 (10 ties)
+gate-failure ticks             0.000     0.000  0/10 (10 ties)
+flourishing loss              -0.018    -0.000  6/10
+
+== mode ==
+metric                         joint    lagged  joint better on
+recovery ticks                19.400    19.600  2/10 (7 ties)
+gate-failure ticks             0.000     0.000  0/10 (10 ties)
+flourishing loss              -0.011    -0.003  6/10
+metric                         joint     fused  joint better on
+recovery ticks                19.400    20.100  3/10 (7 ties)
+gate-failure ticks             0.000     0.000  0/10 (10 ties)
+flourishing loss              -0.011     0.004  6/10
+
+Per family (recovery ticks, joint vs lagged): {"wide": {"joint_wins": 0, "lagged_ties_or_wins": 10, "flourish_not_worse": 5}, "local": {"joint_wins": 0, "lagged_ties_or_wins": 10, "flourish_not_worse": 8}, "mode": {"joint_wins": 2, "lagged_ties_or_wins": 8, "flourish_not_worse": 6}}
+VERDICT (preregistered rule): FUSION NOT WORTH IT, lagged is the build

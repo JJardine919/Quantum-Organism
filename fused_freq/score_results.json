@@ -1,0 +1,279 @@
+{
+ "shapes": {
+  "dev": {
+   "n": 150,
+   "BAR": 125,
+   "CIRCUIT": 116,
+   "NO_ENTANGLE": 112,
+   "SCRAMBLE": 129,
+   "CIRCUIT_plus": {
+    "octonion_shadow": 118,
+    "j3o_collapse": 120,
+    "te_chain": 115,
+    "genomic_mosaic": 112,
+    "carbon_fold": 113,
+    "synaptic_fusion": 115,
+    "photosynthesis": 116
+   },
+   "PLAIN_plus": {
+    "octonion_shadow": 128,
+    "j3o_collapse": 125,
+    "te_chain": 123,
+    "genomic_mosaic": 125,
+    "carbon_fold": 125,
+    "synaptic_fusion": 125,
+    "photosynthesis": 125
+   },
+   "GREEDY": 120
+  },
+  "test": {
+   "n": 150,
+   "BAR": 126,
+   "CIRCUIT": 108,
+   "NO_ENTANGLE": 105,
+   "SCRAMBLE": 121,
+   "CIRCUIT_plus": {
+    "octonion_shadow": 109,
+    "j3o_collapse": 104,
+    "te_chain": 106,
+    "genomic_mosaic": 107,
+    "carbon_fold": 97,
+    "synaptic_fusion": 108,
+    "photosynthesis": 106
+   },
+   "PLAIN_plus": {
+    "octonion_shadow": 131,
+    "j3o_collapse": 126,
+    "te_chain": 122,
+    "genomic_mosaic": 126,
+    "carbon_fold": 120,
+    "synaptic_fusion": 127,
+    "photosynthesis": 126
+   },
+   "GREEDY": 104
+  },
+  "fresh": {
+   "n": 150,
+   "BAR": 118,
+   "CIRCUIT": 100,
+   "NO_ENTANGLE": 97,
+   "SCRAMBLE": 118,
+   "CIRCUIT_plus": {
+    "octonion_shadow": 107,
+    "j3o_collapse": 98,
+    "te_chain": 99,
+    "genomic_mosaic": 99,
+    "carbon_fold": 99,
+    "synaptic_fusion": 102,
+    "photosynthesis": 99
+   },
+   "PLAIN_plus": {
+    "octonion_shadow": 124,
+    "j3o_collapse": 120,
+    "te_chain": 116,
+    "genomic_mosaic": 119,
+    "carbon_fold": 124,
+    "synaptic_fusion": 118,
+    "photosynthesis": 118
+   },
+   "GREEDY": 98
+  }
+ },
+ "greedy_path": [
+  [
+   "j3o_collapse",
+   4
+  ]
+ ],
+ "verdicts": {
+  "CIRCUIT": {
+   "dev": 116,
+   "test": 108,
+   "fresh": 100,
+   "vs_bar_test": "worse",
+   "vs_bar_fresh": "worse",
+   "counts": false
+  },
+  "GREEDY": {
+   "dev": 120,
+   "test": 104,
+   "fresh": 98,
+   "vs_bar_test": "worse",
+   "vs_bar_fresh": "worse",
+   "counts": false
+  },
+  "CIRCUIT+octonion_shadow": {
+   "dev": 118,
+   "test": 109,
+   "fresh": 107,
+   "vs_bar_test": "worse",
+   "vs_bar_fresh": "worse",
+   "counts": false
+  },
+  "CIRCUIT+j3o_collapse": {
+   "dev": 120,
+   "test": 104,
+   "fresh": 98,
+   "vs_bar_test": "worse",
+   "vs_bar_fresh": "worse",
+   "counts": false
+  },
+  "CIRCUIT+te_chain": {
+   "dev": 115,
+   "test": 106,
+   "fresh": 99,
+   "vs_bar_test": "worse",
+   "vs_bar_fresh": "worse",
+   "counts": false
+  },
+  "CIRCUIT+genomic_mosaic": {
+   "dev": 112,
+   "test": 107,
+   "fresh": 99,
+   "vs_bar_test": "worse",
+   "vs_bar_fresh": "worse",
+   "counts": false
+  },
+  "CIRCUIT+carbon_fold": {
+   "dev": 113,
+   "test": 97,
+   "fresh": 99,
+   "vs_bar_test": "worse",
+   "vs_bar_fresh": "worse",
+   "counts": false
+  },
+  "CIRCUIT+synaptic_fusion": {
+   "dev": 115,
+   "test": 108,
+   "fresh": 102,
+   "vs_bar_test": "worse",
+   "vs_bar_fresh": "worse",
+   "counts": false
+  },
+  "CIRCUIT+photosynthesis": {
+   "dev": 116,
+   "test": 106,
+   "fresh": 99,
+   "vs_bar_test": "worse",
+   "vs_bar_fresh": "worse",
+   "counts": false
+  },
+  "PLAIN+octonion_shadow": {
+   "dev": 128,
+   "test": 131,
+   "fresh": 124,
+   "vs_bar_test": "matches",
+   "vs_bar_fresh": "matches",
+   "counts": false
+  },
+  "PLAIN+j3o_collapse": {
+   "dev": 125,
+   "test": 126,
+   "fresh": 120,
+   "vs_bar_test": "matches",
+   "vs_bar_fresh": "matches",
+   "counts": false
+  },
+  "PLAIN+te_chain": {
+   "dev": 123,
+   "test": 122,
+   "fresh": 116,
+   "vs_bar_test": "matches",
+   "vs_bar_fresh": "matches",
+   "counts": false
+  },
+  "PLAIN+genomic_mosaic": {
+   "dev": 125,
+   "test": 126,
+   "fresh": 119,
+   "vs_bar_test": "matches",
+   "vs_bar_fresh": "matches",
+   "counts": false
+  },
+  "PLAIN+carbon_fold": {
+   "dev": 125,
+   "test": 120,
+   "fresh": 124,
+   "vs_bar_test": "matches",
+   "vs_bar_fresh": "matches",
+   "counts": false
+  },
+  "PLAIN+synaptic_fusion": {
+   "dev": 125,
+   "test": 127,
+   "fresh": 118,
+   "vs_bar_test": "matches",
+   "vs_bar_fresh": "matches",
+   "counts": false
+  },
+  "PLAIN+photosynthesis": {
+   "dev": 125,
+   "test": 126,
+   "fresh": 118,
+   "vs_bar_test": "matches",
+   "vs_bar_fresh": "matches",
+   "counts": false
+  }
+ },
+ "service": {
+  "dev": {
+   "n": 30,
+   "BAR": 14,
+   "CIRCUIT": 13,
+   "NO_ENTANGLE": 13,
+   "SCRAMBLE": 16,
+   "CIRCUIT_plus": {
+    "octonion_shadow": 14,
+    "j3o_collapse": 15,
+    "te_chain": 13,
+    "genomic_mosaic": 13,
+    "carbon_fold": 16,
+    "synaptic_fusion": 14,
+    "photosynthesis": 13
+   },
+   "PLAIN_plus": {
+    "octonion_shadow": 14,
+    "j3o_collapse": 15,
+    "te_chain": 15,
+    "genomic_mosaic": 14,
+    "carbon_fold": 13,
+    "synaptic_fusion": 14,
+    "photosynthesis": 14
+   },
+   "GREEDY": 16
+  },
+  "test": {
+   "n": 30,
+   "BAR": 16,
+   "CIRCUIT": 15,
+   "NO_ENTANGLE": 15,
+   "SCRAMBLE": 17,
+   "CIRCUIT_plus": {
+    "octonion_shadow": 12,
+    "j3o_collapse": 15,
+    "te_chain": 17,
+    "genomic_mosaic": 15,
+    "carbon_fold": 16,
+    "synaptic_fusion": 15,
+    "photosynthesis": 15
+   },
+   "PLAIN_plus": {
+    "octonion_shadow": 18,
+    "j3o_collapse": 16,
+    "te_chain": 16,
+    "genomic_mosaic": 16,
+    "carbon_fold": 17,
+    "synaptic_fusion": 16,
+    "photosynthesis": 16
+   },
+   "GREEDY": 16
+  }
+ },
+ "service_greedy": [
+  [
+   "carbon_fold",
+   3
+  ]
+ ],
+ "counted": []
+}

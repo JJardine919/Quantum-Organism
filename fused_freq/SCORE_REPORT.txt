@@ -1,0 +1,29 @@
+Five signal kinds (chance 20%)                 dev   test  fresh   vs bar (test / fresh)   counts?
+  THE BAR: 34 frequency numbers alone       125    126    118
+  control: circuit, no entangling step      112    105     97
+  control: random scramble, no circuit      129    121    118
+  CIRCUIT                                  116    108    100   worse    / worse      no
+  GREEDY                                   120    104     98   worse    / worse      no
+  CIRCUIT+octonion_shadow                  118    109    107   worse    / worse      no
+  CIRCUIT+j3o_collapse                     120    104     98   worse    / worse      no
+  CIRCUIT+te_chain                         115    106     99   worse    / worse      no
+  CIRCUIT+genomic_mosaic                   112    107     99   worse    / worse      no
+  CIRCUIT+carbon_fold                      113     97     99   worse    / worse      no
+  CIRCUIT+synaptic_fusion                  115    108    102   worse    / worse      no
+  CIRCUIT+photosynthesis                   116    106     99   worse    / worse      no
+  PLAIN+octonion_shadow                    128    131    124   matches  / matches    no
+  PLAIN+j3o_collapse                       125    126    120   matches  / matches    no
+  PLAIN+te_chain                           123    122    116   matches  / matches    no
+  PLAIN+genomic_mosaic                     125    126    119   matches  / matches    no
+  PLAIN+carbon_fold                        125    120    124   matches  / matches    no
+  PLAIN+synaptic_fusion                    125    127    118   matches  / matches    no
+  PLAIN+photosynthesis                     125    126    118   matches  / matches    no
+  greedy on dev: +j3o_collapse (+4)
+
+Microsoft service (chance 50%; secondary, 30 windows, no fresh set)     dev   test
+  THE BAR: 34 frequency numbers alone        14     16
+  circuit, no sockets                        13     15
+  greedy (carbon_fold)                       16     16
+  best PLAIN+socket on dev: j3o_collapse  dev 15  test 16
+
+COUNTED (beat the bar by 5 points on test AND fresh): nothing

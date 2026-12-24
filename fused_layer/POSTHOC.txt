@@ -1,0 +1,16 @@
+Looked at afterwards, 2026-12-23. Job: five signal kinds, chance 20%. Same scorer as the locked test.
+
+  raw input, 61 numbers (locked baseline)                 dev  66/150   test  64/150
+  frequency numbers only, 34, as fed                      dev 125/150   test 126/150
+  circuit, no sockets (locked)                            dev  91/150   test  81/150
+  circuit with the entangling step removed                dev  82/150   test  83/150
+  random scramble: cos(A x + b), 65 outputs, no circuit   dev  79/150   test  87/150
+  circuit + synaptic fusion (locked greedy)               dev  93/150   test  86/150
+  no-entangling circuit + synaptic fusion                 dev  82/150   test  86/150
+
+Reading: the locked verdict (LAYER HELPS on shapes) is true against the locked baseline, but it does not survive
+these controls. Removing the entangling step changes nothing (83 vs 81), a random scramble of the same inputs
+with no circuit does as well (87), and the 34 frequency numbers on their own, with no layer, beat everything
+(126). The locked baseline mixed those frequency numbers with 27 segment averages that drag the plain scorer
+down, which is why the layer looked good beside it. Synaptic fusion's gain (+5 on test) is the same size with
+and without entanglement and within what one test set can wobble.

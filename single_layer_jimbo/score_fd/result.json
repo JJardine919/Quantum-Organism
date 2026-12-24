@@ -1,0 +1,38 @@
+{
+ "arms": {
+  "FREQ": [
+   80,
+   83
+  ],
+  "RAW+FREQ": [
+   72,
+   85
+  ],
+  "OLD_DOOR": [
+   51,
+   51
+  ],
+  "FD_NONE": [
+   74,
+   72
+  ],
+  "FD_ALL": [
+   85,
+   75
+  ],
+  "FD_NO_MATH": [
+   81,
+   81
+  ],
+  "FD_SCRAMBLE": [
+   66,
+   58
+  ],
+  "FD_ALL_LAM0": [
+   82,
+   79
+  ]
+ },
+ "verdict": "FRONT DOOR FIXED, SOCKETS STILL DON'T EARN",
+ "math_core": "MATH CORE DOES NOT EARN"
+}

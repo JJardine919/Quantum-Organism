@@ -1,0 +1,3 @@
+Copied unmodified from Jim's Zenodo records:
+borcherds_gate.py, dwave_collapse.py: 10.5281/zenodo.21712743
+moonshine_grading.py (v2) + CORRECTION_20265293.md: 10.5281/zenodo.21941400 (held-out FPR 17%, not 0.05%)

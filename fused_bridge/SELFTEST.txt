@@ -1,0 +1,53 @@
+Fused perception layer build 5 SCAFFOLD self-test (TE + steroid bridge; 16 qubits simulated classically; no quantum advantage; coefficients: TUNED on practice set, frozen (tuned.json))
+ structured window 2, ONE pass:
+  gate: score=0.9863 = 0.6*|r1=0.9771| + 0.4*min(1, 8*peak=0.7882) vs dial 0.35 -> RUN
+  circuit: Stanozolol bridge wiring read in place, 33 controlled-RY pairs; coefficients TUNED on practice, frozen
+    socket bridge_te                  gain=1.00 |change to the 126 angles|=3.9917
+    socket switches                   gain=1.00 |change to the 126 angles|=0.0751
+    socket marks                      gain=1.00 |change to the 126 angles|=0.0379
+    socket loops                      gain=1.00 |change to the 126 angles|=0.0896
+    socket photosynthesis             gain=1.00 |change to the 126 angles|=0.7131   FMO Lindblad, gamma=240 cm^-1, sink yield=0.5574
+    socket octonion_shadow            gain=1.00 |change to the 126 angles|=0.4764
+    socket j3o_collapse               gain=1.00 |change to the 126 angles|=1.1255
+    socket genomic_mosaic             gain=1.00 |change to the 126 angles|=0.1283
+    socket carbon_fold                gain=1.00 |change to the 126 angles|=0.0000   fewer than 2 past windows: contributes 0
+    socket synaptic_fusion            gain=1.00 |change to the 126 angles|=1.9754
+    socket communication              gain=1.00 |change to the 126 angles|=3.1021
+    socket testosterone_bridge        gain=1.00 |change to the 126 angles|=0.0000   MISSING: second bridge: code is held (steroid_bridges.py) but it reads 7 neuron vote margins this layer does not have
+    socket doi_gates                  gain=1.00 |change to the 126 angles|=0.0000   MISSING: 22 restricted Zenodo records are metadata-only; code not held
+    socket voodoo_voice_restricted    gain=1.00 |change to the 126 angles|=0.0000   MISSING: record 24453911 restricted; Voodoo voice code not held
+    socket restricted_bigj_teqa_code  gain=1.00 |change to the 126 angles|=0.0000   MISSING: Big J / TEQA restricted sources; not used or copied here
+    socket bigj_engine_dbx            gain=1.00 |change to the 126 angles|=0.0000   MISSING: Big J engine (Databricks) code not held in this file
+    socket qiskit_aer_hold            gain=1.00 |change to the 126 angles|=0.0000   MISSING: qiskit Aer shots not used; the circuit is simulated exactly with numpy
+    socket dwave_hold                 gain=1.00 |change to the 126 angles|=0.0000   MISSING: D-Wave/QUBO not used; hold socket only
+  ONE fused sum: 126 angles in [-0.157, 2.612] rad (limit +-pi); ONE evolution of 16 qubits; readout 152 numbers |R|=3.6089
+  decision: vote=1 margin=0.3279 bar=0.0000 (coverage dial 0.85) -> ANSWER
+noise: 0 run / 10 skipped of 10 windows; errors 0; mean 0.02 ms/window, max 0.08 ms
+shuffled: 0 run / 10 skipped of 10 windows; errors 0; mean 0.02 ms/window, max 0.03 ms
+structured: 10 run / 0 skipped of 10 windows; errors 0; mean 51.70 ms/window, max 162.45 ms
+slots (SIMULATED, 2,560 spins, seed 4242): 0 run / 10 skipped of 10 windows; errors 0; mean 0.02 ms/window, max 0.05 ms
+repeat: identical=True last digest=640231646db0dc7e
+text enters the fused pass: readout change with vs without text = 1.1732; between two different texts = 0.3844
+socket                     verdict       dial change restores  |cos| with state
+bridge_te                  ATTACHED         1.28e+00     True             0.155  
+switches                   ATTACHED         2.75e-02     True             0.000  
+marks                      ATTACHED         1.24e-02     True             0.006  
+loops                      ATTACHED         4.39e-02     True             0.000  
+photosynthesis             ATTACHED         3.46e-01     True             0.230  FMO Lindblad, gamma=240 cm^-1, sink yield=0.5574
+octonion_shadow            ATTACHED         1.72e-01     True             0.195  
+j3o_collapse               ATTACHED         4.45e-01     True             0.058  
+genomic_mosaic             ATTACHED         3.50e-02     True             0.098  
+carbon_fold                ATTACHED         2.26e-01     True             0.085  
+synaptic_fusion            ATTACHED         8.77e-01     True             0.480  
+communication              ATTACHED         9.94e-01     True             0.102  
+testosterone_bridge        missing (0)      0.00e+00     True               nan  MISSING: second bridge: code is held (steroid_bridges.py) but it reads
+doi_gates                  missing (0)      0.00e+00     True               nan  MISSING: 22 restricted Zenodo records are metadata-only; code not held
+voodoo_voice_restricted    missing (0)      0.00e+00     True               nan  MISSING: record 24453911 restricted; Voodoo voice code not held
+restricted_bigj_teqa_code  missing (0)      0.00e+00     True               nan  MISSING: Big J / TEQA restricted sources; not used or copied here
+bigj_engine_dbx            missing (0)      0.00e+00     True               nan  MISSING: Big J engine (Databricks) code not held in this file
+qiskit_aer_hold            missing (0)      0.00e+00     True               nan  MISSING: qiskit Aer shots not used; the circuit is simulated exactly w
+dwave_hold                 missing (0)      0.00e+00     True               nan  MISSING: D-Wave/QUBO not used; hold socket only
+text-only: {"digest": "1a62aec3f83ec9b0", "question_type": "mixed", "question_confidence": 0.0, "caveat": "shape not meaning; no LLM; the readout is 152 numbers, not an answer"}
+  clean stop: run=10 skip=0 skip_fraction=0.0000 answered=9 abstained=1; residual=0.142853. One layer, no layer 2.
+SELF-TEST PASS: noise/shuffled skipped, structured ran, no errors, repeat identical, text changes the readout, every live socket passes dial + direction
+What this does not prove: organismhood, meaning, savings, carbon credit, quantum advantage, any edge on slots, or that the readout is useful (see the scored test). Missing sockets contributed 0.

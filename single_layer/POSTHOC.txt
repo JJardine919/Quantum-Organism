@@ -1,0 +1,14 @@
+Looked at afterwards (not part of the locked rules), 2026-12-23
+
+shapes   27 segment means (the layer's input)                 dev 41/150  test 51/150
+shapes   25 shape/order/spread numbers (socket engine feed)   dev 65/150  test 76/150
+shapes   34 frequency + jump numbers                          dev 114/150  test 112/150
+service  27 segment means (the layer's input)                 dev 14/30  test 3/30
+service  25 shape/order/spread numbers (socket engine feed)   dev 14/30  test 0/30
+service  34 frequency + jump numbers                          dev 20/30  test 20/30
+
+Reading: the limit is the front door. On shapes, the layer's 27 segment means only reach about a third;
+a different description of the same window does far better with no layer at all.
+On service, the layer's input and the layer are both below a coin flip (50%), so the locked 'LAYER HELPS'
+there compares two failures (10% vs 40%) and should not be read as help. Only the frequency description
+gets above chance on service (20/30), and that is 30 windows: weak evidence.

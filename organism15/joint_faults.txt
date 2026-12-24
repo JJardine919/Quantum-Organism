@@ -1,0 +1,34 @@
+Test B: faults, burst ticks 15-17, amp 0.8, 40 ticks, seeds 0-9
+
+== wide ==
+metric                         joint    lagged  joint better on
+recovery ticks                22.000    22.000  0/10 (10 ties)
+gate-failure ticks             0.000     0.000  0/10 (10 ties)
+flourishing loss              -0.010     0.007  5/10
+metric                         joint     fused  joint better on
+recovery ticks                22.000    22.000  0/10 (10 ties)
+gate-failure ticks             0.000     0.000  0/10 (10 ties)
+flourishing loss              -0.010     0.005  5/10
+
+== local ==
+metric                         joint    lagged  joint better on
+recovery ticks                22.000    21.700  0/10 (9 ties)
+gate-failure ticks             0.000     0.000  0/10 (10 ties)
+flourishing loss              -0.018    -0.004  8/10
+metric                         joint     fused  joint better on
+recovery ticks                22.000    22.000  0/10 (10 ties)
+gate-failure ticks             0.000     0.000  0/10 (10 ties)
+flourishing loss              -0.018    -0.000  6/10
+
+== mode ==
+metric                         joint    lagged  joint better on
+recovery ticks                19.400    19.600  2/10 (7 ties)
+gate-failure ticks             0.000     0.000  0/10 (10 ties)
+flourishing loss              -0.011    -0.003  6/10
+metric                         joint     fused  joint better on
+recovery ticks                19.400    20.100  3/10 (7 ties)
+gate-failure ticks             0.000     0.000  0/10 (10 ties)
+flourishing loss              -0.011     0.004  6/10
+
+Per family (recovery ticks, joint vs lagged): {"wide": {"joint_wins": 0, "lagged_ties_or_wins": 10, "flourish_not_worse": 5}, "local": {"joint_wins": 0, "lagged_ties_or_wins": 10, "flourish_not_worse": 8}, "mode": {"joint_wins": 2, "lagged_ties_or_wins": 8, "flourish_not_worse": 6}}
+VERDICT (preregistered rule): FUSION NOT WORTH IT, lagged is the build
